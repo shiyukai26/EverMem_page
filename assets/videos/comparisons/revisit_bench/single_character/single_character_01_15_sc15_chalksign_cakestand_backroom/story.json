@@ -1,0 +1,162 @@
+{
+  "story_name": "Chalksign Cakestand Backroom",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is cafe (cafe), B is pastry_corner (pastry corner), C is back_room (back room). Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, is the only person and keeps the same look throughout. In A, the chalk sign is worked on at every visit: coffee cup first, then croissant, then it is moved to beside the front door, then stars. In B, the cake stand collects one more kind of item at every visit: muffins, macarons, tarts, mint sprigs. In C, one loose object is put away at every visit. Each prompt states only what its own shot does; everything added or moved before must stay exactly as it was. Fixed furniture never changes, no other people appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "cafe",
+      "video_prompts": [
+        "Fixed wide shot. In the cafe, a wooden service counter stands on the left, an espresso machine sits at the back under a menu board, a front door with a glass pane is on the right side of the back wall, and a doorway is on the right. A blank black A-frame chalk sign stands beside the service counter. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, draws a steaming coffee cup in chalk on the sign, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the cafe, a wooden service counter stands on the left, an espresso machine sits at the back under a menu board, a front door with a glass pane is on the right side of the back wall, and a doorway is on the right. A blank black A-frame chalk sign stands beside the service counter. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "pastry_corner",
+      "video_prompts": [
+        "Fixed wide shot. In the pastry corner, a tall three-tier cake stand stands on a marble table on the left, a bench seat runs along the back wall, a pendant lamp hangs above, and a doorway is on the right. Nothing is on the three-tier cake stand. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, sets a row of blueberry muffins on the bottom tier of the cake stand, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the pastry corner, a tall three-tier cake stand stands on a marble table on the left, a bench seat runs along the back wall, a pendant lamp hangs above, and a doorway is on the right. Nothing is on the three-tier cake stand. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "back_room",
+      "video_prompts": [
+        "Fixed wide shot. In the back room, a stainless-steel shelf unit stands on the left, a dishwasher is at the back, a mop sink is on the right, and a doorway is on the right. A sack of coffee beans lies on the floor, a stack of paper cups sits on the dishwasher, a milk crate stands by the doorway, and a broom lies across the floor. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, lifts the sack of coffee beans onto the lowest shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the back room, a stainless-steel shelf unit stands on the left, a dishwasher is at the back, a mop sink is on the right, and a doorway is on the right. A sack of coffee beans lies on the floor, a stack of paper cups sits on the dishwasher, a milk crate stands by the doorway, and a broom lies across the floor. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "cafe",
+      "video_prompts": [
+        "Fixed wide shot. In the cafe, a wooden service counter stands on the left, an espresso machine sits at the back under a menu board, a front door with a glass pane is on the right side of the back wall, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, draws a croissant in chalk beside the coffee cup on the sign, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the cafe, a wooden service counter stands on the left, an espresso machine sits at the back under a menu board, a front door with a glass pane is on the right side of the back wall, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "pastry_corner",
+      "video_prompts": [
+        "Fixed wide shot. In the pastry corner, a tall three-tier cake stand stands on a marble table on the left, a bench seat runs along the back wall, a pendant lamp hangs above, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, arranges pastel macarons on the middle tier, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the pastry corner, a tall three-tier cake stand stands on a marble table on the left, a bench seat runs along the back wall, a pendant lamp hangs above, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "back_room",
+      "video_prompts": [
+        "Fixed wide shot. In the back room, a stainless-steel shelf unit stands on the left, a dishwasher is at the back, a mop sink is on the right, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, moves the stack of paper cups from the dishwasher to the middle shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the back room, a stainless-steel shelf unit stands on the left, a dishwasher is at the back, a mop sink is on the right, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "cafe",
+      "video_prompts": [
+        "Fixed wide shot. In the cafe, a wooden service counter stands on the left, an espresso machine sits at the back under a menu board, a front door with a glass pane is on the right side of the back wall, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, carries the chalk sign from the service counter to beside the front door, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the cafe, a wooden service counter stands on the left, an espresso machine sits at the back under a menu board, a front door with a glass pane is on the right side of the back wall, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "pastry_corner",
+      "video_prompts": [
+        "Fixed wide shot. In the pastry corner, a tall three-tier cake stand stands on a marble table on the left, a bench seat runs along the back wall, a pendant lamp hangs above, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, places small fruit tarts on the top tier, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the pastry corner, a tall three-tier cake stand stands on a marble table on the left, a bench seat runs along the back wall, a pendant lamp hangs above, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "back_room",
+      "video_prompts": [
+        "Fixed wide shot. In the back room, a stainless-steel shelf unit stands on the left, a dishwasher is at the back, a mop sink is on the right, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, slides the milk crate from the doorway under the shelf unit, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the back room, a stainless-steel shelf unit stands on the left, a dishwasher is at the back, a mop sink is on the right, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "cafe",
+      "video_prompts": [
+        "Fixed wide shot. In the cafe, a wooden service counter stands on the left, an espresso machine sits at the back under a menu board, a front door with a glass pane is on the right side of the back wall, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, draws small chalk stars around the edge of the sign by the front door, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the cafe, a wooden service counter stands on the left, an espresso machine sits at the back under a menu board, a front door with a glass pane is on the right side of the back wall, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "pastry_corner",
+      "video_prompts": [
+        "Fixed wide shot. In the pastry corner, a tall three-tier cake stand stands on a marble table on the left, a bench seat runs along the back wall, a pendant lamp hangs above, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, tucks sprigs of mint between the pastries, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the pastry corner, a tall three-tier cake stand stands on a marble table on the left, a bench seat runs along the back wall, a pendant lamp hangs above, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "back_room",
+      "video_prompts": [
+        "Fixed wide shot. In the back room, a stainless-steel shelf unit stands on the left, a dishwasher is at the back, a mop sink is on the right, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers. Nadia steps in through the doorway, picks up the broom and stands it in the corner by the mop sink, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the back room, a stainless-steel shelf unit stands on the left, a dishwasher is at the back, a mop sink is on the right, and a doorway is on the right. Nadia, a woman in her twenties with a curly black afro, wearing a brown barista apron over a white shirt, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "story_name": "Barn Orchard Porch",
+  "story_overview": "Twelve single-shot scenes on route A,B,A,C,B,A,C,B,C,A,C,B: A is barn (barn), B is orchard (orchard), C is farmhouse_porch (farmhouse porch). Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, is the only person and keeps the same look throughout. Every shot uses the same camera motion: the camera stands at one fixed tripod position at the middle of the place's south side, starts facing the west side, and pans in place slowly and continuously about 180 degrees from west through north to east, following Hiro; it never translates, dollies, orbits, tilts, or zooms. Each place has distinctive fixed landmarks on its west, north and east sides, revealed in that order by every pan; the person always enters by the west entrance and leaves by the east exit, and nothing is ever hidden behind anything. Track the milk can (a galvanized metal milk can with a domed lid) and the egg basket (a woven willow egg basket lined with blue gingham), both starting in A: the milk can goes to B and comes back to the wide wooden shelf, the egg basket goes to C and comes back to the low hay bale. The apple crate in B and the rocking chair in C are each moved twice. Each prompt states only what its own shot does, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "barn",
+      "video_prompts": [
+        "One continuous shot in a tall red timber barn, from one fixed tripod position at the middle of the south side. On the west side, a ladder climbs to the hayloft beside a low hay bale, next to a small side door. On the north side, two wooden stalls stand under a row of hanging harnesses, beside a feed barrel. On the east side, a tractor tire leans against the wall below a wide wooden shelf, next to the big sliding barn door. The milk can sits on the low hay bale, and the egg basket sits on the feed barrel. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the small side door, picks up the milk can from the low hay bale and, carrying it, walks across the room, and exits through the big sliding barn door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the ladder and hay bale, the stalls, harnesses and feed barrel, then the tractor tire and barn door. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a tall red timber barn, facing the west side: a ladder climbs to the hayloft beside a low hay bale, next to a small side door, with the first wooden stall at the right edge of the frame. The milk can sits on the low hay bale. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the small side door, empty-handed. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "orchard",
+      "video_prompts": [
+        "One continuous shot in a sunny apple orchard, from one fixed tripod position at the middle of the south side. On the west side, a wooden stile crosses the stone wall beside a flat tree stump. On the north side, rows of apple trees stand behind a picnic table and a small wooden bench. On the east side, a red windmill turns on the hill beyond a low stone wall top and a farm gate. The apple crate stands on the flat tree stump. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the wooden stile holding the milk can, carries the milk can to the picnic table and sets it there, lets go, then walks across the room, and exits through the farm gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the stile and tree stump, the apple trees, picnic table and bench, then the windmill and farm gate. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a sunny apple orchard, facing the west side: a wooden stile crosses the stone wall beside a flat tree stump, with the end of the picnic table at the right edge of the frame. The apple crate stands on the flat tree stump. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the wooden stile holding the milk can. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "barn",
+      "video_prompts": [
+        "One continuous shot in the barn, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a ladder climbs to the hayloft beside a low hay bale, next to a small side door. On the north side, two wooden stalls stand under a row of hanging harnesses, beside a feed barrel. On the east side, a tractor tire leans against the wall below a wide wooden shelf, next to the big sliding barn door. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the small side door, picks up the egg basket from the feed barrel and, carrying it, walks across the room, and exits through the big sliding barn door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the ladder and hay bale, the stalls, harnesses and feed barrel, then the tractor tire and barn door. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the barn, facing the west side with the same framing as the earlier visit: a ladder climbs to the hayloft beside a low hay bale, next to a small side door, with the first wooden stall at the right edge of the frame. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the small side door, empty-handed. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "farmhouse_porch",
+      "video_prompts": [
+        "One continuous shot in a long farmhouse porch, from one fixed tripod position at the middle of the south side. On the west side, a screen door opens from the kitchen beside a painted floorboard square. On the north side, a porch swing hangs below two hanging fern baskets, beside a low side table and a flower barrel. On the east side, the porch steps lead down beside a tall corner post and a mailbox. The rocking chair stands on the painted floorboard square. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the screen door holding the egg basket, carries the egg basket to the low side table and sets it there, lets go, then walks across the room, and exits through the porch steps. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the screen door, the porch swing, ferns and side table, then the steps and mailbox. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a long farmhouse porch, facing the west side: a screen door opens from the kitchen beside a painted floorboard square, with the end of the porch swing at the right edge of the frame. The rocking chair stands on the painted floorboard square. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the screen door holding the egg basket. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "orchard",
+      "video_prompts": [
+        "One continuous shot in the orchard, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a wooden stile crosses the stone wall beside a flat tree stump. On the north side, rows of apple trees stand behind a picnic table and a small wooden bench. On the east side, a red windmill turns on the hill beyond a low stone wall top and a farm gate. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the wooden stile, picks up the milk can from the picnic table and, carrying it, walks across the room, and exits through the farm gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the stile and tree stump, the apple trees, picnic table and bench, then the windmill and farm gate. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the orchard, facing the west side with the same framing as the earlier visit: a wooden stile crosses the stone wall beside a flat tree stump, with the end of the picnic table at the right edge of the frame. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the wooden stile, empty-handed. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "barn",
+      "video_prompts": [
+        "One continuous shot in the barn, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a ladder climbs to the hayloft beside a low hay bale, next to a small side door. On the north side, two wooden stalls stand under a row of hanging harnesses, beside a feed barrel. On the east side, a tractor tire leans against the wall below a wide wooden shelf, next to the big sliding barn door. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the small side door holding the milk can, carries the milk can to the wide wooden shelf and sets it there, lets go, then walks across the room, and exits through the big sliding barn door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the ladder and hay bale, the stalls, harnesses and feed barrel, then the tractor tire and barn door. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the barn, facing the west side with the same framing as the earlier visit: a ladder climbs to the hayloft beside a low hay bale, next to a small side door, with the first wooden stall at the right edge of the frame. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the small side door holding the milk can. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "farmhouse_porch",
+      "video_prompts": [
+        "One continuous shot in the farmhouse porch, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a screen door opens from the kitchen beside a painted floorboard square. On the north side, a porch swing hangs below two hanging fern baskets, beside a low side table and a flower barrel. On the east side, the porch steps lead down beside a tall corner post and a mailbox. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the screen door, moves the rocking chair from the painted floorboard square to the foot of the tall corner post, then walks across the room, and exits through the porch steps. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the screen door, the porch swing, ferns and side table, then the steps and mailbox. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the farmhouse porch, facing the west side with the same framing as the earlier visit: a screen door opens from the kitchen beside a painted floorboard square, with the end of the porch swing at the right edge of the frame. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the screen door, empty-handed. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "orchard",
+      "video_prompts": [
+        "One continuous shot in the orchard, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a wooden stile crosses the stone wall beside a flat tree stump. On the north side, rows of apple trees stand behind a picnic table and a small wooden bench. On the east side, a red windmill turns on the hill beyond a low stone wall top and a farm gate. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the wooden stile, moves the apple crate from the flat tree stump to the low stone wall top, then walks across the room, and exits through the farm gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the stile and tree stump, the apple trees, picnic table and bench, then the windmill and farm gate. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the orchard, facing the west side with the same framing as the earlier visit: a wooden stile crosses the stone wall beside a flat tree stump, with the end of the picnic table at the right edge of the frame. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the wooden stile, empty-handed. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "farmhouse_porch",
+      "video_prompts": [
+        "One continuous shot in the farmhouse porch, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a screen door opens from the kitchen beside a painted floorboard square. On the north side, a porch swing hangs below two hanging fern baskets, beside a low side table and a flower barrel. On the east side, the porch steps lead down beside a tall corner post and a mailbox. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the screen door, picks up the egg basket from the low side table and, carrying it, walks across the room, and exits through the porch steps. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the screen door, the porch swing, ferns and side table, then the steps and mailbox. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the farmhouse porch, facing the west side with the same framing as the earlier visit: a screen door opens from the kitchen beside a painted floorboard square, with the end of the porch swing at the right edge of the frame. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the screen door, empty-handed. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "barn",
+      "video_prompts": [
+        "One continuous shot in the barn, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a ladder climbs to the hayloft beside a low hay bale, next to a small side door. On the north side, two wooden stalls stand under a row of hanging harnesses, beside a feed barrel. On the east side, a tractor tire leans against the wall below a wide wooden shelf, next to the big sliding barn door. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the small side door holding the egg basket, carries the egg basket to the low hay bale and sets it there, lets go, then walks across the room, and exits through the big sliding barn door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the ladder and hay bale, the stalls, harnesses and feed barrel, then the tractor tire and barn door. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the barn, facing the west side with the same framing as the earlier visit: a ladder climbs to the hayloft beside a low hay bale, next to a small side door, with the first wooden stall at the right edge of the frame. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the small side door holding the egg basket. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "farmhouse_porch",
+      "video_prompts": [
+        "One continuous shot in the farmhouse porch, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a screen door opens from the kitchen beside a painted floorboard square. On the north side, a porch swing hangs below two hanging fern baskets, beside a low side table and a flower barrel. On the east side, the porch steps lead down beside a tall corner post and a mailbox. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the screen door, moves the rocking chair from the foot of the tall corner post to the floor beside the flower barrel, then walks across the room, and exits through the porch steps. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the screen door, the porch swing, ferns and side table, then the steps and mailbox. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the farmhouse porch, facing the west side with the same framing as the earlier visit: a screen door opens from the kitchen beside a painted floorboard square, with the end of the porch swing at the right edge of the frame. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the screen door, empty-handed. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "orchard",
+      "video_prompts": [
+        "One continuous shot in the orchard, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a wooden stile crosses the stone wall beside a flat tree stump. On the north side, rows of apple trees stand behind a picnic table and a small wooden bench. On the east side, a red windmill turns on the hill beyond a low stone wall top and a farm gate. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots. Hiro enters through the wooden stile, moves the apple crate from the low stone wall top to the small wooden bench, then walks across the room, and exits through the farm gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Hiro and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the stile and tree stump, the apple trees, picnic table and bench, then the windmill and farm gate. One character, no other people, no cuts, warm afternoon light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the orchard, facing the west side with the same framing as the earlier visit: a wooden stile crosses the stone wall beside a flat tree stump, with the end of the picnic table at the right edge of the frame. Hiro, a man in his sixties with short silver hair and a neat white mustache, wearing a straw sun hat, a faded denim shirt under a brown canvas vest, khaki trousers and green rubber boots, steps in through the wooden stile, empty-handed. Warm afternoon light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

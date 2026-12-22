@@ -1,0 +1,162 @@
+{
+  "story_name": "Ice Sprinkler Vases",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is catering_kitchen (catering kitchen), B is front_garden (front garden), C is reception (reception). Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, is the only person and keeps the same look throughout. In A, Victor sets something going that runs on its own (the clear ice block melting on the rimmed tray) and stops it at the last visit; in B, Victor starts a second one (the flower bed soil getting wet under the sprinkler) and stops it at the third visit; in C, Victor does a task step by step while the cars on the street outside keeps moving by itself. Whatever runs on its own keeps running while nobody watches, and what was stopped or done stays as it was left. Each prompt states only what its own shot does; every place keeps its fixed landmarks, no other people appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "catering_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the catering kitchen, a steel table with a wide rimmed tray stands in the middle, a walk-in freezer door is on the left, shelves of pans are at the back, and a doorway is on the right. The wide rimmed tray on the steel table is dry, and a big clear ice block sits in a cooler beside it. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, lifts the big ice block out of the cooler onto the rimmed tray, and a few drops run off it, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the catering kitchen, a steel table with a wide rimmed tray stands in the middle, a walk-in freezer door is on the left, shelves of pans are at the back, and a doorway is on the right. The wide rimmed tray on the steel table is dry, and a big clear ice block sits in a cooler beside it. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "front_garden",
+      "video_prompts": [
+        "Fixed wide shot. In the front garden, a dry flower bed with a sprinkler on a hose lies on the left, a hedge runs along the back, a bench is on the right, and a gate is on the right. The soil of the flower bed is pale and dry. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, turns on the sprinkler, and a fan of water starts sweeping over the dry bed, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the front garden, a dry flower bed with a sprinkler on a hose lies on the left, a hedge runs along the back, a bench is on the right, and a gate is on the right. The soil of the flower bed is pale and dry. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "reception",
+      "video_prompts": [
+        "Fixed wide shot. In the reception, a long window ledge runs below a big window onto a street on the back wall, a desk is on the left, a sofa is on the right, and a doorway is on the right. Four small vases of flowers sit on the desk. Cars pass along the street outside. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, sets the tulip vase on the window ledge, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the reception, a long window ledge runs below a big window onto a street on the back wall, a desk is on the left, a sofa is on the right, and a doorway is on the right. Four small vases of flowers sit on the desk. Cars pass along the street outside. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "catering_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the catering kitchen, a steel table with a wide rimmed tray stands in the middle, a walk-in freezer door is on the left, shelves of pans are at the back, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, lays a chef's knife on a cutting board on the table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the catering kitchen, a steel table with a wide rimmed tray stands in the middle, a walk-in freezer door is on the left, shelves of pans are at the back, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "front_garden",
+      "video_prompts": [
+        "Fixed wide shot. In the front garden, a dry flower bed with a sprinkler on a hose lies on the left, a hedge runs along the back, a bench is on the right, and a gate is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, pushes a garden trowel into the soil at the edge of the bed, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the front garden, a dry flower bed with a sprinkler on a hose lies on the left, a hedge runs along the back, a bench is on the right, and a gate is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "reception",
+      "video_prompts": [
+        "Fixed wide shot. In the reception, a long window ledge runs below a big window onto a street on the back wall, a desk is on the left, a sofa is on the right, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, sets the rose vase on the window ledge, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the reception, a long window ledge runs below a big window onto a street on the back wall, a desk is on the left, a sofa is on the right, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "catering_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the catering kitchen, a steel table with a wide rimmed tray stands in the middle, a walk-in freezer door is on the left, shelves of pans are at the back, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, takes a steel pan from the shelf and sets it on the table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the catering kitchen, a steel table with a wide rimmed tray stands in the middle, a walk-in freezer door is on the left, shelves of pans are at the back, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "front_garden",
+      "video_prompts": [
+        "Fixed wide shot. In the front garden, a dry flower bed with a sprinkler on a hose lies on the left, a hedge runs along the back, a bench is on the right, and a gate is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, turns off the sprinkler, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the front garden, a dry flower bed with a sprinkler on a hose lies on the left, a hedge runs along the back, a bench is on the right, and a gate is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "reception",
+      "video_prompts": [
+        "Fixed wide shot. In the reception, a long window ledge runs below a big window onto a street on the back wall, a desk is on the left, a sofa is on the right, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, sets the daisy vase on the window ledge, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the reception, a long window ledge runs below a big window onto a street on the back wall, a desk is on the left, a sofa is on the right, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "catering_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the catering kitchen, a steel table with a wide rimmed tray stands in the middle, a walk-in freezer door is on the left, shelves of pans are at the back, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, carries the tray into the walk-in freezer and closes its door, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the catering kitchen, a steel table with a wide rimmed tray stands in the middle, a walk-in freezer door is on the left, shelves of pans are at the back, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "front_garden",
+      "video_prompts": [
+        "Fixed wide shot. In the front garden, a dry flower bed with a sprinkler on a hose lies on the left, a hedge runs along the back, a bench is on the right, and a gate is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, lays gardening gloves on the bench, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the front garden, a dry flower bed with a sprinkler on a hose lies on the left, a hedge runs along the back, a bench is on the right, and a gate is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "reception",
+      "video_prompts": [
+        "Fixed wide shot. In the reception, a long window ledge runs below a big window onto a street on the back wall, a desk is on the left, a sofa is on the right, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes. Victor steps in through the doorway, sets the iris vase on the window ledge, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the reception, a long window ledge runs below a big window onto a street on the back wall, a desk is on the left, a sofa is on the right, and a doorway is on the right. Victor, a man in his forties with slicked-back gray hair, wearing a black apron over a white chef's shirt, black trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

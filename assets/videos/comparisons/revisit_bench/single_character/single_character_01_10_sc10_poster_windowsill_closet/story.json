@@ -1,0 +1,162 @@
+{
+  "story_name": "Poster Windowsill Closet",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is classroom (classroom), B is science_lab (science lab), C is supply_closet (supply closet). Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, is the only person and keeps the same look throughout. In A, the poster is worked on at every visit: sun first, then planets, then it is moved to the bulletin wall, then title letters. In B, the windowsill collects one more kind of item at every visit: bean cups, magnifier, rock samples, plant labels. In C, one loose object is put away at every visit. Each prompt states only what its own shot does; everything added or moved before must stay exactly as it was. Fixed furniture never changes, no other people appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "classroom",
+      "video_prompts": [
+        "Fixed wide shot. In the classroom, a large teacher's desk stands on the left, a green chalkboard covers the back wall, a bulletin wall is on the right side of the back wall, and a doorway is on the right. A large blank sheet of poster paper lies on the teacher's desk. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, draws a big yellow sun in the corner of the poster paper with markers, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the classroom, a large teacher's desk stands on the left, a green chalkboard covers the back wall, a bulletin wall is on the right side of the back wall, and a doorway is on the right. A large blank sheet of poster paper lies on the teacher's desk. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "science_lab",
+      "video_prompts": [
+        "Fixed wide shot. In the science lab, a long windowsill runs below a row of windows on the left, a black lab bench stands in the middle, a sink is at the back, and a doorway is on the right. Nothing stands on the long windowsill. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, sets a row of paper cups with bean sprouts on the windowsill, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the science lab, a long windowsill runs below a row of windows on the left, a black lab bench stands in the middle, a sink is at the back, and a doorway is on the right. Nothing stands on the long windowsill. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "supply_closet",
+      "video_prompts": [
+        "Fixed wide shot. In the supply closet, deep shelves line the left wall, a mop sink is at the back, a coat rack stands in the corner, and a doorway is on the right. A box of chalk lies on the floor, a stack of notebooks sits on the mop sink edge, a globe stands on the floor by the doorway, and a rolled map leans against the coat rack. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, picks up the box of chalk from the floor and puts it on the lowest shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the supply closet, deep shelves line the left wall, a mop sink is at the back, a coat rack stands in the corner, and a doorway is on the right. A box of chalk lies on the floor, a stack of notebooks sits on the mop sink edge, a globe stands on the floor by the doorway, and a rolled map leans against the coat rack. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "classroom",
+      "video_prompts": [
+        "Fixed wide shot. In the classroom, a large teacher's desk stands on the left, a green chalkboard covers the back wall, a bulletin wall is on the right side of the back wall, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, draws a ring of planets around the sun on the poster, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the classroom, a large teacher's desk stands on the left, a green chalkboard covers the back wall, a bulletin wall is on the right side of the back wall, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "science_lab",
+      "video_prompts": [
+        "Fixed wide shot. In the science lab, a long windowsill runs below a row of windows on the left, a black lab bench stands in the middle, a sink is at the back, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, places a large magnifying glass on a stand beside the cups, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the science lab, a long windowsill runs below a row of windows on the left, a black lab bench stands in the middle, a sink is at the back, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "supply_closet",
+      "video_prompts": [
+        "Fixed wide shot. In the supply closet, deep shelves line the left wall, a mop sink is at the back, a coat rack stands in the corner, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, moves the stack of notebooks from the mop sink to the middle shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the supply closet, deep shelves line the left wall, a mop sink is at the back, a coat rack stands in the corner, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "classroom",
+      "video_prompts": [
+        "Fixed wide shot. In the classroom, a large teacher's desk stands on the left, a green chalkboard covers the back wall, a bulletin wall is on the right side of the back wall, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, lifts the poster off the desk and pins it to the bulletin wall, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the classroom, a large teacher's desk stands on the left, a green chalkboard covers the back wall, a bulletin wall is on the right side of the back wall, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "science_lab",
+      "video_prompts": [
+        "Fixed wide shot. In the science lab, a long windowsill runs below a row of windows on the left, a black lab bench stands in the middle, a sink is at the back, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, lines up five rock samples along the windowsill, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the science lab, a long windowsill runs below a row of windows on the left, a black lab bench stands in the middle, a sink is at the back, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "supply_closet",
+      "video_prompts": [
+        "Fixed wide shot. In the supply closet, deep shelves line the left wall, a mop sink is at the back, a coat rack stands in the corner, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, lifts the globe from the floor onto the top shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the supply closet, deep shelves line the left wall, a mop sink is at the back, a coat rack stands in the corner, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "classroom",
+      "video_prompts": [
+        "Fixed wide shot. In the classroom, a large teacher's desk stands on the left, a green chalkboard covers the back wall, a bulletin wall is on the right side of the back wall, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, writes a large title across the top of the poster on the bulletin wall, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the classroom, a large teacher's desk stands on the left, a green chalkboard covers the back wall, a bulletin wall is on the right side of the back wall, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "science_lab",
+      "video_prompts": [
+        "Fixed wide shot. In the science lab, a long windowsill runs below a row of windows on the left, a black lab bench stands in the middle, a sink is at the back, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, pushes a small paper label into each bean cup, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the science lab, a long windowsill runs below a row of windows on the left, a black lab bench stands in the middle, a sink is at the back, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "supply_closet",
+      "video_prompts": [
+        "Fixed wide shot. In the supply closet, deep shelves line the left wall, a mop sink is at the back, a coat rack stands in the corner, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers. Daniel steps in through the doorway, hangs the rolled map by its string from a hook of the coat rack, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the supply closet, deep shelves line the left wall, a mop sink is at the back, a coat rack stands in the corner, and a doorway is on the right. Daniel, a man in his twenties with short dark hair and round glasses, wearing a navy sweater vest over a white shirt, gray trousers and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

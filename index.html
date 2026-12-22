@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EverMem: Online Updating and Evolving World States for Long Video Generation</title>
+  <meta name="description" content="EverMem is an online world-state memory for multi-shot long video generation: a graph memory updated after every clip, and off-screen rollouts that keep unobserved processes evolving.">
+  <meta property="og:title" content="EverMem: Online Updating and Evolving World States for Long Video Generation">
+  <meta property="og:image" content="assets/videos/overview/EverMem_demo_arxiv.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="EverMem, back to top">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="2" y="3" width="24" height="5" rx="1.5"/><rect x="2" y="11.5" width="16" height="5" rx="1.5"/><rect x="2" y="20" width="24" height="5" rx="1.5"/></svg>
+      <b>Ever<span>Mem</span></b></a>
+    <nav aria-label="Sections">
+      <a href="#why">Why</a>
+      <a href="#method">Method</a>
+      <a href="#bench">Benchmark</a>
+      <a href="#results">Results</a>
+      <a href="#compare">Comparisons</a>
+      <a href="#bibtex">BibTeX</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- ===================== Hero ===================== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Long video generation · online world-state memory</p>
+        <h1>EverMem</h1>
+        <p class="subtitle">Online Updating and Evolving World States for Long Video Generation</p>
+        <!-- Authors and affiliations as on the paper and the title slide of assets/videos/overview/EverMem_demo_arxiv.mp4 -->
+        <p class="authors">
+          <span>Yukai Shi<sup>1,2</sup></span>, <span>Xiaohang Zhan<sup>2</sup></span>, <span>Soo Ye Kim<sup>2</sup></span>,
+          <span>Hyeonho Jeong<sup>2</sup></span>, <span>Yao-Chih Lee<sup>2</sup></span>, <span>Yijun Li<sup>2</sup></span>,
+          <span>Yan Kang<sup>2</sup></span>, <span>Ding Liu<sup>2</sup></span>, <span>Zhe Lin<sup>2</sup></span>,
+          <span>Heung-Yeung Shum<sup>1</sup></span>, <span>Yuqian Zhou<sup>2</sup></span>
+        </p>
+        <div class="affil">
+          <span class="org"><img src="assets/images/logos/tsinghua.png" alt="Tsinghua University logo" width="44" height="44"><span><sup>1</sup>Tsinghua University</span></span>
+          <span class="org"><img src="assets/images/logos/adobe.png" alt="Adobe logo" width="40" height="36"><span><sup>2</sup>Adobe Research</span></span>
+        </div>
+        <div class="cta">
+          <!-- TODO: paper, code and benchmark links; until then the buttons keep their look but are not links.
+               Code and Benchmark are pending open-source approval. -->
+          <a class="btn is-pending" aria-disabled="true" title="Coming soon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h8.6L20 7.4V22H6zm8 1.6V8h4.4M9 12h7M9 15.5h7M9 19h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Paper</a>
+          <a class="btn is-pending" aria-disabled="true" title="Open-source approval pending">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.880-1.370-3.880-1.370-.53-1.330-1.280-1.690-1.280-1.690-1.050-.71.08-.7.08-.7 1.160.08 1.770 1.190 1.770 1.190 1.030 1.770 2.700 1.260 3.360.96.1-.75.4-1.260.73-1.550-2.550-.29-5.240-1.280-5.240-5.680 0-1.260.45-2.280 1.190-3.090-.12-.29-.52-1.460.11-3.050 0 0 .97-.31 3.170 1.180a11 11 0 0 1 5.770 0c2.200-1.490 3.170-1.180 3.170-1.180.63 1.590.23 2.760.11 3.050.74.81 1.190 1.830 1.190 3.090 0 4.410-2.690 5.390-5.250 5.670.41.36.78 1.060.78 2.140v3.170c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>Code<span class="pending-tag">Open-source approval pending</span></a>
+          <a class="btn is-pending" aria-disabled="true" title="Open-source approval pending">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Benchmark<span class="pending-tag">Open-source approval pending</span></a>
+          <a class="btn ghost" href="#compare">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h8v14H3zM13 5h8v14h-8z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>Comparisons</a>
+        </div>
+      </div>
+
+      <figure class="hero-video">
+        <div class="vid">
+          <video id="overview-video" controls playsinline preload="metadata"
+                 poster="assets/videos/overview/EverMem_demo_arxiv.jpg" src="assets/videos/overview/EverMem_demo_arxiv.mp4"></video>
+        </div>
+        <figcaption><b>EverMem in 2:42.</b> The problem, the online graph memory, a demo story and the comparisons with
+          MovieAgent and StoryEngine. With sound.</figcaption>
+      </figure>
+
+      <div class="tiles">
+        <div class="tile"><b>768</b><span>shots in Revisit-Bench: 64 stories, every scene visited four times</span></div>
+        <div class="tile"><b>0.644</b><span>edit persistence (Edit-P), against 0.416 for the best baseline</span></div>
+        <div class="tile"><b>0.924</b><span>location identity (ID-Loc) on revisits, against 0.772</span></div>
+        <div class="tile"><b>0.901</b><span>off-screen control (OES-Ctrl): what should stay still, stays still</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 01 Why ===================== -->
+  <section id="why" class="band">
+    <div class="wrap">
+      <p class="eyebrow">01 · Why</p>
+      <h2>Long videos need a world state that persists and evolves.</h2>
+      <p class="lede">A long video is generated clip by clip, so it needs a world state that outlives each clip.
+        Changes that have already happened must be <b>preserved</b>, and processes that are still under way must
+        keep <b>evolving</b> even when no camera is watching. Previous memories cannot do both: keyframe memories
+        entangle each subject's state inside past observations, and global references are never updated with what
+        the generated clips changed.</p>
+
+      <div class="two">
+        <article class="card problem">
+          <p class="tag">Requirement 1</p>
+          <h3>Realized changes should <em class="red">persist</em> across revisits.</h3>
+          <p>Edits accumulate across revisits: the den's tree gains ornaments, then lights, then a star, and the living
+            room's wreath keeps its place when the bow is added. Each change has to survive every later cut.</p>
+          <div class="vid req-vid"><video src="assets/videos/requirements/req1_persist.mp4" poster="assets/videos/requirements/req1_persist.jpg" muted loop playsinline preload="metadata" controls aria-label="EverMem video: decorations accumulate across six shots in a living room and a den"></video></div>
+        </article>
+        <article class="card problem">
+          <p class="tag">Requirement 2</p>
+          <h3>Unobserved processes should keep <em class="red">evolving</em> off-screen.</h3>
+          <p>While the camera is in the cupboard, the tea keeps steeping. On return it must be further along, and
+            the glass of plain water beside it must still be clear.</p>
+          <div class="vid req-vid"><video src="assets/videos/requirements/req2_offscreen.mp4" poster="assets/videos/requirements/req2_offscreen.jpg" muted loop playsinline preload="metadata" controls aria-label="EverMem video: tea darkens off-screen while the glass of plain water stays clear"></video></div>
+        </article>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- ===================== 02 Method ===================== -->
+  <section id="method">
+    <div class="wrap">
+      <p class="eyebrow">02 · Method</p>
+      <h2>One shared memory, updated online after every clip.</h2>
+      <p class="lede">EverMem treats long video generation as a Markov process over world states. The memory
+        <i>W<sub>n</sub></i> after clip <i>n</i> summarizes everything the next transition needs. Two modules write to
+        it: an observation module that records what each clip changed, and an off-screen module that advances what the
+        camera did not see.</p>
+
+      <div class="eq card">
+        <div class="eq-main"><i>p</i>(<i>W</i><sub>n+1</sub> | <i>W</i><sub>0:n</sub>, <i>V</i><sub>1:n</sub>, <i>E</i><sub>1:n+1</sub>)
+          &nbsp;=&nbsp; <i>p</i>(<i>W</i><sub>n+1</sub> | <i>W</i><sub>n</sub>, <i>E</i><sub>n+1</sub>)</div>
+        <div class="eq-steps">
+          <span><i>V</i><sub>n+1</sub> ∼ <i>p</i><sub>vid</sub>(· | <i>C</i><sub>n+1</sub>, <i>E</i><sub>n+1</sub>)<small>generate the clip from retrieved conditions</small></span>
+          <span>Δ<sup>obs</sup> = <i>U</i>(<i>W</i><sub>n</sub>, <i>V</i><sub>n+1</sub>, <i>E</i><sub>n+1</sub>)<small>observed changes</small></span>
+          <span>Δ<sup>off</sup> = <i>F</i>(<i>W</i><sub>n</sub>, <i>E</i><sub>n+1</sub>)<small>off-screen evolution</small></span>
+          <span><i>W</i><sub>n+1</sub> = <i>M</i>(<i>W</i><sub>n</sub>, Δ<sup>obs</sup>, Δ<sup>off</sup>)<small>merge, keep the rest</small></span>
+        </div>
+      </div>
+
+      <div class="design reveal">
+        <div class="design-head"><span class="num">1</span>
+          <div><h3>Online graph memory</h3>
+            <p>The memory is a graph of scenes, characters and entities. Each node stores image references, a textual
+              state and a flag for ongoing processes; edges store scene membership and possession.</p></div></div>
+        <div class="split">
+          <div class="split-text">
+            <div class="contrast">
+              <p class="tag muted-tag">Baseline</p>
+              <h4>Fixed global references</h4>
+              <p>The same references condition every clip, and keyframes pile up. While the camera is in the cupboard
+                nothing changes at the tea counter, so the tea is frozen on return and identities drift.</p>
+            </div>
+            <div class="contrast">
+              <p class="tag">EverMem</p>
+              <h4>Online Markovian graph memory</h4>
+              <p>Each clip updates the world state <i>W</i><sub>n</sub>, and the next clip is conditioned on it. Off-screen
+                evolution advances the unobserved tea counter, so the tea is amber when the camera returns.</p>
+            </div>
+          </div>
+          <figure class="card fig plain">
+            <button class="zoom" type="button" aria-label="Enlarge figure">
+            <img src="assets/images/figures/framework_overview.webp" alt="Top: fixed global references, where the tea level freezes and identity drifts. Bottom: the online Markovian graph memory, updated after each clip, with off-screen evolution turning the tea amber." loading="lazy" width="2000" height="1507"></button>
+            <figcaption><b>Figure 2.</b> Instead of fixed references and keyframe accumulation, EverMem updates the world
+              state online from observed changes and off-screen evolution.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="design reveal">
+        <div class="design-head"><span class="num">2</span>
+          <div><h3>Observation module</h3>
+            <p>After every clip, the MLLM compares selected keyframes with the stored references, finds the affected
+              subgraph and updates it: scene views through verified image edits, character location and look, entity
+              positions and who holds what. Ongoing processes are marked for the off-screen module.</p></div></div>
+        <figure class="card fig">
+          <button class="zoom" type="button" aria-label="Enlarge figure">
+            <img src="assets/images/figures/pipeline.webp" alt="EverMem overview: graph memory update loop, the observation module that extracts changes and refreshes visual memory, and the off-screen module that rolls out unobserved dynamics." loading="lazy" width="2000" height="960"></button>
+          <figcaption><b>Figure 4.</b> (a) The graph memory merges observed changes, off-screen evolution and unchanged
+            states to condition the next clip. (b) The observation module extracts realized changes and marks ongoing
+            processes. (c) The off-screen module advances unobserved processes with auxiliary video rollouts.</figcaption>
+        </figure>
+      </div>
+
+      <div class="design reveal">
+        <div class="design-head"><span class="num">3</span>
+          <div><h3>Off-screen module</h3>
+            <p>An MLLM planner decides which processes keep running while unobserved, and the same video model renders
+              an auxiliary clip over the same interval. Video rollouts use temporal priors, so long changes such as a
+              bath filling come out right where a single image edit would guess. The rollout updates memory but never
+              appears in the final video.</p></div></div>
+        <figure class="card fig">
+          <button class="zoom" type="button" aria-label="Enlarge figure">
+            <img src="assets/images/figures/off-screen_overview.webp" alt="Evolution engine: three scenes (garden, bathroom, street) keep evolving over time while the observer path visits one at a time; unseen scenes are advanced off-screen and pruned when no longer needed." loading="lazy" width="2000" height="909"></button>
+          <figcaption><b>Figure 3.</b> Decoupling observation from world evolution. The evolution engine advances every
+            active scene, including those off-screen, while the observer chooses what appears in the final video.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== 03 Benchmark ===================== -->
+  <section id="bench" class="band">
+    <div class="wrap">
+      <p class="eyebrow">03 · Revisit-Bench</p>
+      <h2>64 stories, 768 shots, and every scene comes back three times.</h2>
+      <p class="lede">Each story has 12 shots over three scenes: a first visit and three revisits per scene, and every
+        shot asks a character to change the scene. Four levels add one difficulty each to the single-character base.</p>
+
+      <div class="levels">
+        <article class="card level"><span class="lv">L1</span><h4>Single character</h4><p>Realized changes must persist.</p></article>
+        <article class="card level"><span class="lv">L2</span><h4>Multi character</h4><p>Who holds what, and where they left it.</p></article>
+        <article class="card level"><span class="lv">L3</span><h4>Large scene</h4><p>Spatial layout under camera motion.</p></article>
+        <article class="card level"><span class="lv">L4</span><h4>Dynamic scene</h4><p>Processes evolve while unobserved.</p></article>
+      </div>
+
+      <figure class="card fig reveal">
+        <button class="zoom" type="button" aria-label="Enlarge figure">
+          <img src="assets/images/figures/benchmark_structure.webp" alt="Revisit-Bench: four capability levels with example scene sequences, and the evaluation metrics grouped into basic, intra-shot and cross-scene revisit." loading="lazy" width="2000" height="667"></button>
+        <figcaption><b>Figure 5.</b> (a) Four capability levels. (b) Metrics for basic quality, text alignment, intra-shot
+          consistency, and cross-scene revisits: edit realization and persistence, character, object and location identity,
+          and off-screen evolution of targets and controls.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===================== 04 Results ===================== -->
+  <section id="results">
+    <div class="wrap">
+      <p class="eyebrow">04 · Results</p>
+      <h2>Changes stay, places stay, and the off-screen world moves on.</h2>
+      <p class="lede">EverMem against the agentic frameworks MovieAgent and StoryEngine. All three use MiniMax-H3 as the
+        video model, Qwen3.8-27B as the MLLM and FLUX.2 klein for images, and generate shot by shot.</p>
+
+      <div id="compare" class="compare-block">
+        <h3 class="sub first">Side-by-side comparisons</h3>
+        <p class="sub-lede">Forty stories, ten per level, given to all three methods with the same script. The three videos
+          play in sync, and a shot chip moves all three to the start of that shot. Clips are muted.</p>
+      <div id="group-cards" class="group-cards" role="tablist" aria-label="Benchmark level"></div>
+      <div id="case-pills" class="pills" role="tablist" aria-label="Stories"></div>
+
+      <div class="card case">
+        <div class="case-head">
+          <div>
+            <h3 id="case-title"></h3>
+            <p id="case-watch" class="watch"></p>
+          </div>
+          <span id="case-set" class="set-badge"></span>
+        </div>
+        <div id="compare-grid" class="compare-grid"></div>
+        <div class="controls" aria-label="Playback">
+          <button id="cmp-play" class="ctl" type="button" aria-label="Play">
+            <svg viewBox="0 0 24 24" class="i-play"><path d="M8 5v14l11-7z"/></svg>
+            <svg viewBox="0 0 24 24" class="i-pause"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+          </button>
+          <input id="cmp-seek" class="seek" type="range" min="0" max="1000" value="0" aria-label="Seek">
+          <div class="seg" role="group" aria-label="Speed">
+            <button type="button" data-rate="0.5">0.5×</button>
+            <button type="button" data-rate="1">1×</button>
+            <button type="button" data-rate="2" aria-pressed="true">2×</button>
+          </div>
+        </div>
+        <ol id="cmp-shots" class="shots" aria-label="Shots"></ol>
+        <div class="case-foot">
+          <div class="now">
+            <p class="now-label">Shot <span id="cmp-shot-num">1</span> · <span id="cmp-shot-place"></span></p>
+            <p id="cmp-prompt" class="prompt"></p>
+          </div>
+          <div id="scores" class="scores">
+            <p class="panel-title">Scores for this story</p>
+            <div id="score-rows" class="bars"></div>
+            <small>Benchmark scores of this story, 0 to 1, higher is better.</small>
+          </div>
+        </div>
+      </div>
+
+      </div>
+
+      <h3 class="sub">Quantitative results on Revisit-Bench</h3>
+
+      <div class="card results first">
+        <div class="results-top">
+          <div id="subset-tabs" class="tabs" role="tablist" aria-label="Benchmark subset"></div>
+          <div class="legend">
+            <span><i class="sw ours"></i>EverMem</span><span><i class="sw base"></i>Baselines</span>
+          </div>
+        </div>
+        <div class="results-grid">
+          <div>
+            <p class="panel-title">Cross-scene revisit</p>
+            <div id="revisit-bars" class="bars"></div>
+          </div>
+          <div>
+            <p class="panel-title">Basic and intra-shot</p>
+            <div id="basic-bars" class="bars"></div>
+          </div>
+        </div>
+        <details class="table-view">
+          <summary>Show the full table</summary>
+          <div class="table-scroll"><table id="table1"></table></div>
+        </details>
+        <small>Table 1 of the paper, MiniMax-H3. Higher is better for every metric; – is not applicable (off-screen
+          evolution is scored on the dynamic-scene level only). EverMem has slightly lower aesthetic quality.</small>
+      </div>
+
+
+      <div class="two">
+        <div class="card ablation">
+          <p class="panel-title">Each module adds what it is for</p>
+          <div class="table-scroll"><table id="table2"></table></div>
+          <small>Table 2: cumulative module ablation on the dynamic-scene level. The graph memory lifts identity, multi-view
+            updating lifts edit persistence, and off-screen evolution lifts both off-screen scores.</small>
+        </div>
+        <figure class="card fig plain">
+          <p class="panel-title">No drift over ten revisits</p>
+          <button class="zoom" type="button" aria-label="Enlarge figure">
+            <img src="assets/images/figures/drifting_bench.webp" alt="Line charts of Edit-R, Edit-P, ID-Loc and revisit score over ten revisits, EverMem above StoryEngine and MovieAgent throughout." loading="lazy" width="1200" height="960"></button>
+          <figcaption><b>Figure 7.</b> 10 stories of 22 shots, two scenes visited 11 times each with a change in every shot.
+            EverMem stays ahead on Edit-P, ID-Loc and the overall revisit score throughout.</figcaption>
+        </figure>
+      </div>
+
+
+      <h3 class="sub">Beyond storytelling</h3>
+      <p class="sub-lede">EverMem as global memory for continuous world generation, as a proof of concept with clip-by-clip
+        bidirectional generation.</p>
+      <div class="two world">
+        <figure class="card fig plain">
+          <div class="vid wide"><video controls playsinline preload="metadata" muted
+               poster="assets/videos/world/square_wandering.jpg" src="assets/videos/world/square_wandering.mp4"></video></div>
+          <figcaption><b>Video world model.</b> Wandering a town square: the layout around the fountain stays the same, and
+            the bouquet and the coffee picked up on the way are still there on the return.</figcaption>
+        </figure>
+        <figure class="card fig plain">
+          <div class="vid wide"><video controls playsinline preload="metadata" muted
+               poster="assets/videos/world/workshop_robot.jpg" src="assets/videos/world/workshop_robot.mp4"></video></div>
+          <figcaption><b>Embodied scenario.</b> A robot workshop: the opened machine panel and the part put into storage keep
+            their state across viewpoints.</figcaption>
+        </figure>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== BibTeX ===================== -->
+  <section id="bibtex" class="band">
+    <div class="wrap">
+      <div class="bib-head">
+        <h2>BibTeX</h2>
+        <button id="copy-bib" class="copy" type="button">Copy</button>
+      </div>
+      <!-- TODO: add the arXiv id once it exists -->
+      <pre><code id="bib-code">@article{shi2026evermem,
+  title   = {EverMem: Online Updating and Evolving World States for Long Video Generation},
+  author  = {Shi, Yukai and Zhan, Xiaohang and Kim, Soo Ye and Jeong, Hyeonho and Lee, Yao-Chih and
+             Li, Yijun and Kang, Yan and Liu, Ding and Lin, Zhe and Shum, Heung-Yeung and Zhou, Yuqian},
+  year    = {2026}
+}</code></pre>
+    </div>
+  </section>
+</main>
+
+<div id="lightbox" class="lightbox" hidden>
+  <button class="lb-close" type="button" aria-label="Close">×</button>
+  <img alt="">
+</div>
+
+<script src="static/data/site.js"></script>
+<script src="static/js/main.js"></script>
+</body>
+</html>

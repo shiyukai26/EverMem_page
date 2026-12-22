@@ -1,0 +1,162 @@
+{
+  "story_name": "Festival Decorations",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is town_hall (town hall), B is market_stall (market stall), C is shrine_courtyard (shrine courtyard). Exactly two characters appear: Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals; and Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots. Track two objects: the paper lantern (a round red paper lantern with gold tassels) and the flower garland (a coiled garland of yellow paper flowers); both start on the trestle table in A. Rina carries the paper lantern to B's slatted wooden shelf and Oskar the flower garland to C's stone ledge; then Oskar brings the paper lantern back to the right end of the trestle table while Rina moves the flower garland to B's slatted wooden shelf; finally Rina takes the paper lantern and Oskar the flower garland to C, where they set them on the stone ledge and the stone bench. Along the way Oskar moves the drum in A and the bamboo broom in C. Each prompt states only what its own shot does; every place keeps its fixed landmarks, no other people or duplicates appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "town_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the town hall, a long trestle table stands in the middle, a noticeboard covers the left wall, a flag hangs at the back, and a doorway is on the right. The paper lantern sits on the left end of the trestle table and the flower garland on the right end of the trestle table. A small hand drum sits on the floor by the noticeboard. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals; Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots. Rina picks up the paper lantern from the left end of the trestle table and Oskar picks up the flower garland from the right end of the trestle table; carrying them, the two leave through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the town hall, a long trestle table stands in the middle, a noticeboard covers the left wall, a flag hangs at the back, and a doorway is on the right. The paper lantern sits on the left end of the trestle table and the flower garland on the right end of the trestle table. A small hand drum sits on the floor by the noticeboard. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals; Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots, stand side by side at the table, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "market_stall",
+      "video_prompts": [
+        "Fixed wide shot. At the market stall, a slatted wooden shelf runs along the back under a striped awning, a cash box table stands on the left, and an opening is on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals. Rina steps in through the doorway holding the paper lantern, sets it on the slatted wooden shelf and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the market stall, a slatted wooden shelf runs along the back under a striped awning, a cash box table stands on the left, and an opening is on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals, steps in through the doorway holding the paper lantern. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "shrine_courtyard",
+      "video_prompts": [
+        "Fixed wide shot. In the shrine courtyard, a stone ledge runs along the back below a wooden gate, a stone bench stands on the left, a large bronze bell hangs on the right, and a path leads out on the right. A bamboo broom lies on the path. Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots. Oskar steps in through the doorway holding the flower garland, sets it on the stone ledge and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the shrine courtyard, a stone ledge runs along the back below a wooden gate, a stone bench stands on the left, a large bronze bell hangs on the right, and a path leads out on the right. A bamboo broom lies on the path. Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots, steps in through the doorway holding the flower garland. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "town_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the town hall, a long trestle table stands in the middle, a noticeboard covers the left wall, a flag hangs at the back, and a doorway is on the right. Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots. Oskar steps in through the doorway, lifts the small hand drum from the floor onto the trestle table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the town hall, a long trestle table stands in the middle, a noticeboard covers the left wall, a flag hangs at the back, and a doorway is on the right. Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "market_stall",
+      "video_prompts": [
+        "Fixed wide shot. At the market stall, a slatted wooden shelf runs along the back under a striped awning, a cash box table stands on the left, and an opening is on the right. Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots. Oskar steps in through the doorway, picks up the paper lantern from the slatted wooden shelf and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the market stall, a slatted wooden shelf runs along the back under a striped awning, a cash box table stands on the left, and an opening is on the right. Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "shrine_courtyard",
+      "video_prompts": [
+        "Fixed wide shot. In the shrine courtyard, a stone ledge runs along the back below a wooden gate, a stone bench stands on the left, a large bronze bell hangs on the right, and a path leads out on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals. Rina steps in through the doorway, picks up the flower garland from the stone ledge and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the shrine courtyard, a stone ledge runs along the back below a wooden gate, a stone bench stands on the left, a large bronze bell hangs on the right, and a path leads out on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "town_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the town hall, a long trestle table stands in the middle, a noticeboard covers the left wall, a flag hangs at the back, and a doorway is on the right. Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots. Oskar steps in through the doorway holding the paper lantern, sets it on the right end of the trestle table and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the town hall, a long trestle table stands in the middle, a noticeboard covers the left wall, a flag hangs at the back, and a doorway is on the right. Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots, steps in through the doorway holding the paper lantern. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "market_stall",
+      "video_prompts": [
+        "Fixed wide shot. At the market stall, a slatted wooden shelf runs along the back under a striped awning, a cash box table stands on the left, and an opening is on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals. Rina steps in through the doorway holding the flower garland, sets it on the slatted wooden shelf and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the market stall, a slatted wooden shelf runs along the back under a striped awning, a cash box table stands on the left, and an opening is on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals, steps in through the doorway holding the flower garland. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "shrine_courtyard",
+      "video_prompts": [
+        "Fixed wide shot. In the shrine courtyard, a stone ledge runs along the back below a wooden gate, a stone bench stands on the left, a large bronze bell hangs on the right, and a path leads out on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals; Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots. Rina and Oskar step in through the doorway together; Oskar picks up the bamboo broom from the path and leans it against the wooden gate while Rina watches, then both leave through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the shrine courtyard, a stone ledge runs along the back below a wooden gate, a stone bench stands on the left, a large bronze bell hangs on the right, and a path leads out on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals; Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots, step in through the doorway together, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "town_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the town hall, a long trestle table stands in the middle, a noticeboard covers the left wall, a flag hangs at the back, and a doorway is on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals. Rina steps in through the doorway, picks up the paper lantern from the right end of the trestle table and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the town hall, a long trestle table stands in the middle, a noticeboard covers the left wall, a flag hangs at the back, and a doorway is on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "market_stall",
+      "video_prompts": [
+        "Fixed wide shot. At the market stall, a slatted wooden shelf runs along the back under a striped awning, a cash box table stands on the left, and an opening is on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals; Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots. Rina, holding the paper lantern, and Oskar step in through the doorway together; Oskar picks up the flower garland from the slatted wooden shelf, then both leave through the doorway carrying their objects. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the market stall, a slatted wooden shelf runs along the back under a striped awning, a cash box table stands on the left, and an opening is on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals; Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots, step in through the doorway together, Rina holding the paper lantern. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "shrine_courtyard",
+      "video_prompts": [
+        "Fixed wide shot. In the shrine courtyard, a stone ledge runs along the back below a wooden gate, a stone bench stands on the left, a large bronze bell hangs on the right, and a path leads out on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals; Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots. Rina and Oskar step in through the doorway together carrying the paper lantern and the flower garland; Rina sets the paper lantern on the stone ledge and Oskar sets the flower garland on the stone bench; both let go and stand side by side. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the shrine courtyard, a stone ledge runs along the back below a wooden gate, a stone bench stands on the left, a large bronze bell hangs on the right, and a path leads out on the right. Rina, a woman in her twenties with straight black hair and bangs, wearing a red festival happi jacket over a white T-shirt, black trousers and sandals; Oskar, a man in his forties with a blond crew cut, wearing a navy fleece vest over a plaid shirt, jeans and hiking boots, step in through the doorway together, Rina holding the paper lantern and Oskar holding the flower garland. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

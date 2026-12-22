@@ -1,0 +1,162 @@
+{
+  "story_name": "Teapot Trough Plates",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is sunroom (sunroom), B is stable_yard (stable yard), C is dining_room (dining room). Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, is the only person and keeps the same look throughout. In A, Owen sets something going that runs on its own (the tea steeping in the glass teapot) and stops it at the last visit; in B, Owen starts a second one (the water in the metal trough) and stops it at the third visit; in C, Owen does a task step by step while the orange goldfish swimming in its bowl keeps moving by itself. Whatever runs on its own keeps running while nobody watches, and what was stopped or done stays as it was left. Each prompt states only what its own shot does; every place keeps its fixed landmarks, no other people appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "sunroom",
+      "video_prompts": [
+        "Fixed wide shot. In the sunroom, a small glass table with a clear glass teapot stands in the middle, wicker chairs are on the left, tall windows fill the back wall, and a doorway is on the right. The clear glass teapot holds plain hot water, with a tin of loose black tea beside it. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, spoons black tea into the glass teapot's infuser and lowers it into the water, and brown swirls spread, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the sunroom, a small glass table with a clear glass teapot stands in the middle, wicker chairs are on the left, tall windows fill the back wall, and a doorway is on the right. The clear glass teapot holds plain hot water, with a tin of loose black tea beside it. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "stable_yard",
+      "video_prompts": [
+        "Fixed wide shot. In the stable yard, a long metal water trough with a hose tap stands on the left, a stable door is at the back, a hay rack is on the right, and a gate is on the right. The water trough is dry and a coiled green hose hangs on its tap. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, uncoils the green hose, puts its end in the trough and opens the tap, so water gushes in, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the stable yard, a long metal water trough with a hose tap stands on the left, a stable door is at the back, a hay rack is on the right, and a gate is on the right. The water trough is dry and a coiled green hose hangs on its tap. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "dining_room",
+      "video_prompts": [
+        "Fixed wide shot. In the dining room, a long wooden table with four chairs stands in the middle, a goldfish bowl sits on a sideboard at the back, a window is on the left, and a doorway is on the right. A stack of four white plates sits on the sideboard. An orange goldfish swims in the bowl. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, sets the first plate on the dining table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the dining room, a long wooden table with four chairs stands in the middle, a goldfish bowl sits on a sideboard at the back, a window is on the left, and a doorway is on the right. A stack of four white plates sits on the sideboard. An orange goldfish swims in the bowl. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "sunroom",
+      "video_prompts": [
+        "Fixed wide shot. In the sunroom, a small glass table with a clear glass teapot stands in the middle, wicker chairs are on the left, tall windows fill the back wall, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, sets a white porcelain teacup on the glass table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the sunroom, a small glass table with a clear glass teapot stands in the middle, wicker chairs are on the left, tall windows fill the back wall, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "stable_yard",
+      "video_prompts": [
+        "Fixed wide shot. In the stable yard, a long metal water trough with a hose tap stands on the left, a stable door is at the back, a hay rack is on the right, and a gate is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, hangs a full hay net on the hay rack, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the stable yard, a long metal water trough with a hose tap stands on the left, a stable door is at the back, a hay rack is on the right, and a gate is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "dining_room",
+      "video_prompts": [
+        "Fixed wide shot. In the dining room, a long wooden table with four chairs stands in the middle, a goldfish bowl sits on a sideboard at the back, a window is on the left, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, sets the second plate on the dining table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the dining room, a long wooden table with four chairs stands in the middle, a goldfish bowl sits on a sideboard at the back, a window is on the left, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "sunroom",
+      "video_prompts": [
+        "Fixed wide shot. In the sunroom, a small glass table with a clear glass teapot stands in the middle, wicker chairs are on the left, tall windows fill the back wall, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, places a yellow cushion on a wicker chair, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the sunroom, a small glass table with a clear glass teapot stands in the middle, wicker chairs are on the left, tall windows fill the back wall, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "stable_yard",
+      "video_prompts": [
+        "Fixed wide shot. In the stable yard, a long metal water trough with a hose tap stands on the left, a stable door is at the back, a hay rack is on the right, and a gate is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, closes the hose tap, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the stable yard, a long metal water trough with a hose tap stands on the left, a stable door is at the back, a hay rack is on the right, and a gate is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "dining_room",
+      "video_prompts": [
+        "Fixed wide shot. In the dining room, a long wooden table with four chairs stands in the middle, a goldfish bowl sits on a sideboard at the back, a window is on the left, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, sets the third plate on the dining table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the dining room, a long wooden table with four chairs stands in the middle, a goldfish bowl sits on a sideboard at the back, a window is on the left, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "sunroom",
+      "video_prompts": [
+        "Fixed wide shot. In the sunroom, a small glass table with a clear glass teapot stands in the middle, wicker chairs are on the left, tall windows fill the back wall, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, lifts the infuser out of the teapot and sets it on a saucer, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the sunroom, a small glass table with a clear glass teapot stands in the middle, wicker chairs are on the left, tall windows fill the back wall, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "stable_yard",
+      "video_prompts": [
+        "Fixed wide shot. In the stable yard, a long metal water trough with a hose tap stands on the left, a stable door is at the back, a hay rack is on the right, and a gate is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, sets a red bucket beside the stable door, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the stable yard, a long metal water trough with a hose tap stands on the left, a stable door is at the back, a hay rack is on the right, and a gate is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "dining_room",
+      "video_prompts": [
+        "Fixed wide shot. In the dining room, a long wooden table with four chairs stands in the middle, a goldfish bowl sits on a sideboard at the back, a window is on the left, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots. Owen steps in through the doorway, sets the fourth plate on the dining table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the dining room, a long wooden table with four chairs stands in the middle, a goldfish bowl sits on a sideboard at the back, a window is on the left, and a doorway is on the right. Owen, a man in his sixties with white hair and a white beard, wearing a green wool vest over a checked shirt, corduroy trousers and brown boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

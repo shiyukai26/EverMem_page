@@ -1,0 +1,162 @@
+{
+  "story_name": "Toy Shop Stock",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is toy_shop (toy shop), B is stockroom (stockroom), C is shop_window (shop window). Exactly two characters appear: Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes; and Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers. Track two objects: the wooden robot (a jointed wooden toy robot painted silver) and the music box (a carved wooden music box with a dancer on top); both start on the wrapping counter in A. Lily carries the wooden robot to B's metal shelf and Desmond the music box to C's painted ledge; then Desmond brings the wooden robot back to the right end of the wrapping counter while Lily moves the music box to B's metal shelf; finally Lily takes the wooden robot and Desmond the music box to C, where they set them on the painted ledge and the window bench. Along the way Desmond moves the tape dispenser in A and the teddy bear in C. Each prompt states only what its own shot does; every place keeps its fixed landmarks, no other people or duplicates appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "toy_shop",
+      "video_prompts": [
+        "Fixed wide shot. In the toy shop, a long wrapping counter stands in the middle, a rocking horse stands on the left, shelves of puzzles line the back wall, and a doorway is on the right. The wooden robot sits on the left end of the wrapping counter and the music box on the right end of the wrapping counter. A red tape dispenser sits on the rocking horse saddle. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes; Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers. Lily picks up the wooden robot from the left end of the wrapping counter and Desmond picks up the music box from the right end of the wrapping counter; carrying them, the two leave through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the toy shop, a long wrapping counter stands in the middle, a rocking horse stands on the left, shelves of puzzles line the back wall, and a doorway is on the right. The wooden robot sits on the left end of the wrapping counter and the music box on the right end of the wrapping counter. A red tape dispenser sits on the rocking horse saddle. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes; Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers, stand side by side at the table, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "stockroom",
+      "video_prompts": [
+        "Fixed wide shot. In the stockroom, a metal shelf runs along the back wall under a caged light, boxes of stuffed animals are stacked on the left, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes. Lily steps in through the doorway holding the wooden robot, sets it on the metal shelf and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the stockroom, a metal shelf runs along the back wall under a caged light, boxes of stuffed animals are stacked on the left, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes, steps in through the doorway holding the wooden robot. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "shop_window",
+      "video_prompts": [
+        "Fixed wide shot. At the shop window, a painted ledge runs behind the glass at the back, a low window bench stands on the left, a toy train circles a small track on the right, and a doorway is on the right. A large brown teddy bear sits on the floor by the train track. Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers. Desmond steps in through the doorway holding the music box, sets it on the painted ledge and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop window, a painted ledge runs behind the glass at the back, a low window bench stands on the left, a toy train circles a small track on the right, and a doorway is on the right. A large brown teddy bear sits on the floor by the train track. Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers, steps in through the doorway holding the music box. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "toy_shop",
+      "video_prompts": [
+        "Fixed wide shot. In the toy shop, a long wrapping counter stands in the middle, a rocking horse stands on the left, shelves of puzzles line the back wall, and a doorway is on the right. Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers. Desmond steps in through the doorway, moves the red tape dispenser from the rocking horse saddle to the wrapping counter, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the toy shop, a long wrapping counter stands in the middle, a rocking horse stands on the left, shelves of puzzles line the back wall, and a doorway is on the right. Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "stockroom",
+      "video_prompts": [
+        "Fixed wide shot. In the stockroom, a metal shelf runs along the back wall under a caged light, boxes of stuffed animals are stacked on the left, and a doorway is on the right. Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers. Desmond steps in through the doorway, picks up the wooden robot from the metal shelf and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the stockroom, a metal shelf runs along the back wall under a caged light, boxes of stuffed animals are stacked on the left, and a doorway is on the right. Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "shop_window",
+      "video_prompts": [
+        "Fixed wide shot. At the shop window, a painted ledge runs behind the glass at the back, a low window bench stands on the left, a toy train circles a small track on the right, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes. Lily steps in through the doorway, picks up the music box from the painted ledge and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop window, a painted ledge runs behind the glass at the back, a low window bench stands on the left, a toy train circles a small track on the right, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "toy_shop",
+      "video_prompts": [
+        "Fixed wide shot. In the toy shop, a long wrapping counter stands in the middle, a rocking horse stands on the left, shelves of puzzles line the back wall, and a doorway is on the right. Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers. Desmond steps in through the doorway holding the wooden robot, sets it on the right end of the wrapping counter and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the toy shop, a long wrapping counter stands in the middle, a rocking horse stands on the left, shelves of puzzles line the back wall, and a doorway is on the right. Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers, steps in through the doorway holding the wooden robot. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "stockroom",
+      "video_prompts": [
+        "Fixed wide shot. In the stockroom, a metal shelf runs along the back wall under a caged light, boxes of stuffed animals are stacked on the left, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes. Lily steps in through the doorway holding the music box, sets it on the metal shelf and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the stockroom, a metal shelf runs along the back wall under a caged light, boxes of stuffed animals are stacked on the left, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes, steps in through the doorway holding the music box. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "shop_window",
+      "video_prompts": [
+        "Fixed wide shot. At the shop window, a painted ledge runs behind the glass at the back, a low window bench stands on the left, a toy train circles a small track on the right, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes; Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers. Lily and Desmond step in through the doorway together; Desmond lifts the large teddy bear from the floor and sits it on the window bench while Lily watches, then both leave through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop window, a painted ledge runs behind the glass at the back, a low window bench stands on the left, a toy train circles a small track on the right, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes; Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers, step in through the doorway together, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "toy_shop",
+      "video_prompts": [
+        "Fixed wide shot. In the toy shop, a long wrapping counter stands in the middle, a rocking horse stands on the left, shelves of puzzles line the back wall, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes. Lily steps in through the doorway, picks up the wooden robot from the right end of the wrapping counter and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the toy shop, a long wrapping counter stands in the middle, a rocking horse stands on the left, shelves of puzzles line the back wall, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "stockroom",
+      "video_prompts": [
+        "Fixed wide shot. In the stockroom, a metal shelf runs along the back wall under a caged light, boxes of stuffed animals are stacked on the left, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes; Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers. Lily, holding the wooden robot, and Desmond step in through the doorway together; Desmond picks up the music box from the metal shelf, then both leave through the doorway carrying their objects. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the stockroom, a metal shelf runs along the back wall under a caged light, boxes of stuffed animals are stacked on the left, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes; Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers, step in through the doorway together, Lily holding the wooden robot. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "shop_window",
+      "video_prompts": [
+        "Fixed wide shot. At the shop window, a painted ledge runs behind the glass at the back, a low window bench stands on the left, a toy train circles a small track on the right, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes; Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers. Lily and Desmond step in through the doorway together carrying the wooden robot and the music box; Lily sets the wooden robot on the painted ledge and Desmond sets the music box on the window bench; both let go and stand side by side. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop window, a painted ledge runs behind the glass at the back, a low window bench stands on the left, a toy train circles a small track on the right, and a doorway is on the right. Lily, a woman in her twenties with short curly red hair, wearing a yellow raincoat over a striped dress, green tights and red shoes; Desmond, a man in his sixties with white hair and a trimmed white beard, wearing a green cardigan, a checked shirt, brown trousers and slippers, step in through the doorway together, Lily holding the wooden robot and Desmond holding the music box. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

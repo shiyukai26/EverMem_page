@@ -1,0 +1,162 @@
+{
+  "story_name": "Vacuum Bin Coats",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is loft (loft), B is laundry (laundry room), C is entry_hall (entry hall). Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, is the only person and keeps the same look throughout. In A, Anika sets something going that runs on its own (the three piles of confetti the robot vacuum is clearing) and stops it at the last visit; in B, Anika starts a second one (the water and suds in the washing machine drum) and stops it at the third visit; in C, Anika does a task step by step while striped fish swimming in the aquarium keeps moving by itself. Whatever runs on its own keeps running while nobody watches, and what was stopped or done stays as it was left. Each prompt states only what its own shot does; every place keeps its fixed landmarks, no other people appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "loft",
+      "video_prompts": [
+        "Fixed wide shot. In the loft, a wide wooden floor stretches in the middle with a robot vacuum dock at the back wall, a long sofa is on the left, a floor lamp is on the right, and a doorway is on the right. Three small piles of colorful paper confetti lie on the floor, and a round white robot vacuum sits on its dock. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, presses the button on the robot vacuum, and it rolls off its dock toward the first confetti pile, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the loft, a wide wooden floor stretches in the middle with a robot vacuum dock at the back wall, a long sofa is on the left, a floor lamp is on the right, and a doorway is on the right. Three small piles of colorful paper confetti lie on the floor, and a round white robot vacuum sits on its dock. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "laundry",
+      "video_prompts": [
+        "Fixed wide shot. In the laundry room, a front-loading washing machine with a round glass door stands on the left, a shelf of detergents is at the back, a laundry basket is on the right, and a doorway is on the right. The washing machine's drum is filled with clothes and dry, its door closed. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, pours detergent into the washing machine and starts it, and water begins swirling into the drum, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the laundry room, a front-loading washing machine with a round glass door stands on the left, a shelf of detergents is at the back, a laundry basket is on the right, and a doorway is on the right. The washing machine's drum is filled with clothes and dry, its door closed. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "entry_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the entry hall, a row of brass coat hooks runs along the left wall, a large aquarium stands on a cabinet at the back, a bench is on the right, and a doorway is on the right. Four coats lie on the bench: gray, camel, red and green. Striped fish swim in the aquarium. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, hangs the gray coat on a brass hook, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the entry hall, a row of brass coat hooks runs along the left wall, a large aquarium stands on a cabinet at the back, a bench is on the right, and a doorway is on the right. Four coats lie on the bench: gray, camel, red and green. Striped fish swim in the aquarium. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "loft",
+      "video_prompts": [
+        "Fixed wide shot. In the loft, a wide wooden floor stretches in the middle with a robot vacuum dock at the back wall, a long sofa is on the left, a floor lamp is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, places an orange cushion on the long sofa, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the loft, a wide wooden floor stretches in the middle with a robot vacuum dock at the back wall, a long sofa is on the left, a floor lamp is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "laundry",
+      "video_prompts": [
+        "Fixed wide shot. In the laundry room, a front-loading washing machine with a round glass door stands on the left, a shelf of detergents is at the back, a laundry basket is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, lays a folded shirt in the laundry basket, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the laundry room, a front-loading washing machine with a round glass door stands on the left, a shelf of detergents is at the back, a laundry basket is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "entry_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the entry hall, a row of brass coat hooks runs along the left wall, a large aquarium stands on a cabinet at the back, a bench is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, hangs the camel coat on a brass hook, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the entry hall, a row of brass coat hooks runs along the left wall, a large aquarium stands on a cabinet at the back, a bench is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "loft",
+      "video_prompts": [
+        "Fixed wide shot. In the loft, a wide wooden floor stretches in the middle with a robot vacuum dock at the back wall, a long sofa is on the left, a floor lamp is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, lays a magazine on the sofa armrest, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the loft, a wide wooden floor stretches in the middle with a robot vacuum dock at the back wall, a long sofa is on the left, a floor lamp is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "laundry",
+      "video_prompts": [
+        "Fixed wide shot. In the laundry room, a front-loading washing machine with a round glass door stands on the left, a shelf of detergents is at the back, a laundry basket is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, presses stop on the washing machine, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the laundry room, a front-loading washing machine with a round glass door stands on the left, a shelf of detergents is at the back, a laundry basket is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "entry_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the entry hall, a row of brass coat hooks runs along the left wall, a large aquarium stands on a cabinet at the back, a bench is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, hangs the red coat on a brass hook, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the entry hall, a row of brass coat hooks runs along the left wall, a large aquarium stands on a cabinet at the back, a bench is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "loft",
+      "video_prompts": [
+        "Fixed wide shot. In the loft, a wide wooden floor stretches in the middle with a robot vacuum dock at the back wall, a long sofa is on the left, a floor lamp is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, picks up the robot vacuum and puts it back on its dock, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the loft, a wide wooden floor stretches in the middle with a robot vacuum dock at the back wall, a long sofa is on the left, a floor lamp is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "laundry",
+      "video_prompts": [
+        "Fixed wide shot. In the laundry room, a front-loading washing machine with a round glass door stands on the left, a shelf of detergents is at the back, a laundry basket is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, puts a green detergent bottle back on the shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the laundry room, a front-loading washing machine with a round glass door stands on the left, a shelf of detergents is at the back, a laundry basket is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "entry_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the entry hall, a row of brass coat hooks runs along the left wall, a large aquarium stands on a cabinet at the back, a bench is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers. Anika steps in through the doorway, hangs the green coat on a brass hook, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the entry hall, a row of brass coat hooks runs along the left wall, a large aquarium stands on a cabinet at the back, a bench is on the right, and a doorway is on the right. Anika, a woman in her thirties with short platinum hair, wearing a black blazer over a white T-shirt, slim gray trousers and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

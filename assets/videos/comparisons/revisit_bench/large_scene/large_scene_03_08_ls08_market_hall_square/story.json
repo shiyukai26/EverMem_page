@@ -1,0 +1,162 @@
+{
+  "story_name": "Market Hall Square",
+  "story_overview": "Twelve single-shot scenes on route A,B,A,C,B,A,C,B,C,A,C,B: A is market_hall (market hall), B is spice_alley (spice alley), C is town_square (town square). Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, is the only person and keeps the same look throughout. Every shot uses the same camera motion: the camera stands at one fixed tripod position at the middle of the place's south side, starts facing the west side, and pans in place slowly and continuously about 180 degrees from west through north to east, following Yuki; it never translates, dollies, orbits, tilts, or zooms. Each place has distinctive fixed landmarks on its west, north and east sides, revealed in that order by every pan; the person always enters by the west entrance and leaves by the east exit, and nothing is ever hidden behind anything. Track the cheese wheel (a round wheel of yellow cheese in wax) and the bread basket (a long wicker bread basket), both starting in A: the cheese wheel goes to B and comes back to the high tiled counter, the bread basket goes to C and comes back to the low wooden crate. The price sign in B and the crate of lemons in C are each moved twice. Each prompt states only what its own shot does, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "market_hall",
+      "video_prompts": [
+        "One continuous shot in a vaulted market hall, from one fixed tripod position at the middle of the south side. On the west side, a cheese counter stands beside a low wooden crate, next to the side entrance. On the north side, iron arches rise above a long butcher's stall and a stone bench. On the east side, a flower stall stands beside a high tiled counter, next to the main arch. The cheese wheel sits on the low wooden crate, and the bread basket sits on the stone bench. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the side entrance, picks up the cheese wheel from the low wooden crate and, carrying it, walks across the room, and exits through the main arch. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the cheese counter and crate, the iron arches and butcher's stall, then the flower stall and main arch. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a vaulted market hall, facing the west side: a cheese counter stands beside a low wooden crate, next to the side entrance, with the end of the butcher's stall at the right edge of the frame. The cheese wheel sits on the low wooden crate. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the side entrance, empty-handed. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "spice_alley",
+      "video_prompts": [
+        "One continuous shot in a narrow covered spice alley, from one fixed tripod position at the middle of the south side. On the west side, an archway opens beside a round brass tray table. On the north side, sacks of colored spices line a stall below hanging lamps, beside a wooden barrel and a folding stool. On the east side, a carpet stall hangs rugs beside a low step and the alley's far opening. The price sign stands on the round brass tray table. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the archway holding the cheese wheel, carries the cheese wheel to the top of the wooden barrel and sets it there, lets go, then walks across the room, and exits through the far opening. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the archway and tray table, the spice sacks and hanging lamps, then the carpet stall. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a narrow covered spice alley, facing the west side: an archway opens beside a round brass tray table, with the end of the spice stall at the right edge of the frame. The price sign stands on the round brass tray table. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the archway holding the cheese wheel. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "market_hall",
+      "video_prompts": [
+        "One continuous shot in the market hall, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a cheese counter stands beside a low wooden crate, next to the side entrance. On the north side, iron arches rise above a long butcher's stall and a stone bench. On the east side, a flower stall stands beside a high tiled counter, next to the main arch. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the side entrance, picks up the bread basket from the stone bench and, carrying it, walks across the room, and exits through the main arch. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the cheese counter and crate, the iron arches and butcher's stall, then the flower stall and main arch. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the market hall, facing the west side with the same framing as the earlier visit: a cheese counter stands beside a low wooden crate, next to the side entrance, with the end of the butcher's stall at the right edge of the frame. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the side entrance, empty-handed. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "town_square",
+      "video_prompts": [
+        "One continuous shot in a sunny cobbled town square, from one fixed tripod position at the middle of the south side. On the west side, a lane opens beside a stone horse trough. On the north side, a clock tower rises behind a fountain, a market cart and a lamppost. On the east side, a cafe terrace with striped umbrellas stands beside a low wall and a side street. The crate of lemons stands on the edge of the horse trough. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the lane holding the bread basket, carries the bread basket to the market cart and sets it there, lets go, then walks across the room, and exits through the side street. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the lane and horse trough, the clock tower, fountain and cart, then the cafe terrace and side street. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a sunny cobbled town square, facing the west side: a lane opens beside a stone horse trough, with the edge of the fountain at the right edge of the frame. The crate of lemons stands on the edge of the horse trough. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the lane holding the bread basket. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "spice_alley",
+      "video_prompts": [
+        "One continuous shot in the spice alley, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, an archway opens beside a round brass tray table. On the north side, sacks of colored spices line a stall below hanging lamps, beside a wooden barrel and a folding stool. On the east side, a carpet stall hangs rugs beside a low step and the alley's far opening. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the archway, picks up the cheese wheel from the top of the wooden barrel and, carrying it, walks across the room, and exits through the far opening. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the archway and tray table, the spice sacks and hanging lamps, then the carpet stall. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the spice alley, facing the west side with the same framing as the earlier visit: an archway opens beside a round brass tray table, with the end of the spice stall at the right edge of the frame. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the archway, empty-handed. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "market_hall",
+      "video_prompts": [
+        "One continuous shot in the market hall, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a cheese counter stands beside a low wooden crate, next to the side entrance. On the north side, iron arches rise above a long butcher's stall and a stone bench. On the east side, a flower stall stands beside a high tiled counter, next to the main arch. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the side entrance holding the cheese wheel, carries the cheese wheel to the high tiled counter and sets it there, lets go, then walks across the room, and exits through the main arch. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the cheese counter and crate, the iron arches and butcher's stall, then the flower stall and main arch. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the market hall, facing the west side with the same framing as the earlier visit: a cheese counter stands beside a low wooden crate, next to the side entrance, with the end of the butcher's stall at the right edge of the frame. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the side entrance holding the cheese wheel. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "town_square",
+      "video_prompts": [
+        "One continuous shot in the town square, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a lane opens beside a stone horse trough. On the north side, a clock tower rises behind a fountain, a market cart and a lamppost. On the east side, a cafe terrace with striped umbrellas stands beside a low wall and a side street. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the lane, moves the crate of lemons from the edge of the horse trough to the low wall, then walks across the room, and exits through the side street. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the lane and horse trough, the clock tower, fountain and cart, then the cafe terrace and side street. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the town square, facing the west side with the same framing as the earlier visit: a lane opens beside a stone horse trough, with the edge of the fountain at the right edge of the frame. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the lane, empty-handed. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "spice_alley",
+      "video_prompts": [
+        "One continuous shot in the spice alley, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, an archway opens beside a round brass tray table. On the north side, sacks of colored spices line a stall below hanging lamps, beside a wooden barrel and a folding stool. On the east side, a carpet stall hangs rugs beside a low step and the alley's far opening. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the archway, moves the price sign from the round brass tray table to the low step, then walks across the room, and exits through the far opening. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the archway and tray table, the spice sacks and hanging lamps, then the carpet stall. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the spice alley, facing the west side with the same framing as the earlier visit: an archway opens beside a round brass tray table, with the end of the spice stall at the right edge of the frame. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the archway, empty-handed. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "town_square",
+      "video_prompts": [
+        "One continuous shot in the town square, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a lane opens beside a stone horse trough. On the north side, a clock tower rises behind a fountain, a market cart and a lamppost. On the east side, a cafe terrace with striped umbrellas stands beside a low wall and a side street. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the lane, picks up the bread basket from the market cart and, carrying it, walks across the room, and exits through the side street. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the lane and horse trough, the clock tower, fountain and cart, then the cafe terrace and side street. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the town square, facing the west side with the same framing as the earlier visit: a lane opens beside a stone horse trough, with the edge of the fountain at the right edge of the frame. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the lane, empty-handed. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "market_hall",
+      "video_prompts": [
+        "One continuous shot in the market hall, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a cheese counter stands beside a low wooden crate, next to the side entrance. On the north side, iron arches rise above a long butcher's stall and a stone bench. On the east side, a flower stall stands beside a high tiled counter, next to the main arch. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the side entrance holding the bread basket, carries the bread basket to the low wooden crate and sets it there, lets go, then walks across the room, and exits through the main arch. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the cheese counter and crate, the iron arches and butcher's stall, then the flower stall and main arch. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the market hall, facing the west side with the same framing as the earlier visit: a cheese counter stands beside a low wooden crate, next to the side entrance, with the end of the butcher's stall at the right edge of the frame. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the side entrance holding the bread basket. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "town_square",
+      "video_prompts": [
+        "One continuous shot in the town square, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a lane opens beside a stone horse trough. On the north side, a clock tower rises behind a fountain, a market cart and a lamppost. On the east side, a cafe terrace with striped umbrellas stands beside a low wall and a side street. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the lane, moves the crate of lemons from the low wall to the foot of the lamppost, then walks across the room, and exits through the side street. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the lane and horse trough, the clock tower, fountain and cart, then the cafe terrace and side street. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the town square, facing the west side with the same framing as the earlier visit: a lane opens beside a stone horse trough, with the edge of the fountain at the right edge of the frame. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the lane, empty-handed. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "spice_alley",
+      "video_prompts": [
+        "One continuous shot in the spice alley, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, an archway opens beside a round brass tray table. On the north side, sacks of colored spices line a stall below hanging lamps, beside a wooden barrel and a folding stool. On the east side, a carpet stall hangs rugs beside a low step and the alley's far opening. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs. Yuki enters through the archway, moves the price sign from the low step to the spot beside the folding stool, then walks across the room, and exits through the far opening. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Yuki and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the archway and tray table, the spice sacks and hanging lamps, then the carpet stall. One character, no other people, no cuts, bright midday light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the spice alley, facing the west side with the same framing as the earlier visit: an archway opens beside a round brass tray table, with the end of the spice stall at the right edge of the frame. Yuki, a woman in her thirties with a short black bob and bangs, wearing a white chef's coat with rolled sleeves, a green apron, black trousers and red clogs, steps in through the archway, empty-handed. Bright midday light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

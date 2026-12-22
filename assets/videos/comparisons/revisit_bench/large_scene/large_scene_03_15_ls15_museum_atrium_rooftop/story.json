@@ -1,0 +1,162 @@
+{
+  "story_name": "Museum Atrium Rooftop",
+  "story_overview": "Twelve single-shot scenes on route A,B,A,C,B,A,C,B,C,A,C,B: A is museum_atrium (museum atrium), B is sculpture_hall (sculpture hall), C is rooftop_terrace (rooftop terrace). Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, is the only person and keeps the same look throughout. Every shot uses the same camera motion: the camera stands at one fixed tripod position at the middle of the place's south side, starts facing the west side, and pans in place slowly and continuously about 180 degrees from west through north to east, following Leo; it never translates, dollies, orbits, tilts, or zooms. Each place has distinctive fixed landmarks on its west, north and east sides, revealed in that order by every pan; the person always enters by the west entrance and leaves by the east exit, and nothing is ever hidden behind anything. Track the model ship (a model sailing ship in a glass case) and the bronze bust (a small bronze bust), both starting in A: the model ship goes to B and comes back to the long white bench, the bronze bust goes to C and comes back to the low granite block. The rope stanchion in B and the telescope in C are each moved twice. Each prompt states only what its own shot does, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "museum_atrium",
+      "video_prompts": [
+        "One continuous shot in a vast museum atrium, from one fixed tripod position at the middle of the south side. On the west side, a ticket desk stands beside a low granite block, next to a side entrance. On the north side, a dinosaur skeleton towers behind a wide information plinth and a stone ledge. On the east side, a glass elevator rises beside a long white bench and the rooftop stairs. The model ship sits on the low granite block, and the bronze bust sits on the stone ledge. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the side entrance, picks up the model ship from the low granite block and, carrying it, walks across the room, and exits through the rooftop stairs. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the ticket desk and granite block, the dinosaur skeleton and plinth, then the glass elevator and bench. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a vast museum atrium, facing the west side: a ticket desk stands beside a low granite block, next to a side entrance, with the tail of the dinosaur skeleton at the right edge of the frame. The model ship sits on the low granite block. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the side entrance, empty-handed. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "sculpture_hall",
+      "video_prompts": [
+        "One continuous shot in a marble sculpture hall, from one fixed tripod position at the middle of the south side. On the west side, a tall doorway opens beside a square marble pedestal. On the north side, a giant marble statue stands in a niche behind a long display table and a round floor medallion. On the east side, a row of busts lines the wall above a low marble ledge and an exit arch. The rope stanchion stands on the square marble pedestal. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the tall doorway holding the model ship, carries the model ship to the long display table and sets it there, lets go, then walks across the room, and exits through the exit arch. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the doorway and pedestal, the giant statue and display table, then the row of busts and exit arch. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a marble sculpture hall, facing the west side: a tall doorway opens beside a square marble pedestal, with the end of the display table at the right edge of the frame. The rope stanchion stands on the square marble pedestal. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the tall doorway holding the model ship. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "museum_atrium",
+      "video_prompts": [
+        "One continuous shot in the museum atrium, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a ticket desk stands beside a low granite block, next to a side entrance. On the north side, a dinosaur skeleton towers behind a wide information plinth and a stone ledge. On the east side, a glass elevator rises beside a long white bench and the rooftop stairs. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the side entrance, picks up the bronze bust from the stone ledge and, carrying it, walks across the room, and exits through the rooftop stairs. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the ticket desk and granite block, the dinosaur skeleton and plinth, then the glass elevator and bench. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the museum atrium, facing the west side with the same framing as the earlier visit: a ticket desk stands beside a low granite block, next to a side entrance, with the tail of the dinosaur skeleton at the right edge of the frame. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the side entrance, empty-handed. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "rooftop_terrace",
+      "video_prompts": [
+        "One continuous shot in a museum rooftop terrace, from one fixed tripod position at the middle of the south side. On the west side, a stair door opens beside a wooden deck box. On the north side, the city skyline spreads behind a glass railing, a long planter and a flat deck square. On the east side, a weather station mast stands beside a wide parapet and a service door. The telescope stands on the wooden deck box. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the stair door holding the bronze bust, carries the bronze bust to the long planter edge and sets it there, lets go, then walks across the room, and exits through the service door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the stair door and deck box, the skyline and glass railing, then the weather mast and service door. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a museum rooftop terrace, facing the west side: a stair door opens beside a wooden deck box, with the end of the long planter at the right edge of the frame. The telescope stands on the wooden deck box. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the stair door holding the bronze bust. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "sculpture_hall",
+      "video_prompts": [
+        "One continuous shot in the sculpture hall, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a tall doorway opens beside a square marble pedestal. On the north side, a giant marble statue stands in a niche behind a long display table and a round floor medallion. On the east side, a row of busts lines the wall above a low marble ledge and an exit arch. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the tall doorway, picks up the model ship from the long display table and, carrying it, walks across the room, and exits through the exit arch. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the doorway and pedestal, the giant statue and display table, then the row of busts and exit arch. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the sculpture hall, facing the west side with the same framing as the earlier visit: a tall doorway opens beside a square marble pedestal, with the end of the display table at the right edge of the frame. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the tall doorway, empty-handed. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "museum_atrium",
+      "video_prompts": [
+        "One continuous shot in the museum atrium, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a ticket desk stands beside a low granite block, next to a side entrance. On the north side, a dinosaur skeleton towers behind a wide information plinth and a stone ledge. On the east side, a glass elevator rises beside a long white bench and the rooftop stairs. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the side entrance holding the model ship, carries the model ship to the long white bench and sets it there, lets go, then walks across the room, and exits through the rooftop stairs. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the ticket desk and granite block, the dinosaur skeleton and plinth, then the glass elevator and bench. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the museum atrium, facing the west side with the same framing as the earlier visit: a ticket desk stands beside a low granite block, next to a side entrance, with the tail of the dinosaur skeleton at the right edge of the frame. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the side entrance holding the model ship. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "rooftop_terrace",
+      "video_prompts": [
+        "One continuous shot in the rooftop terrace, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a stair door opens beside a wooden deck box. On the north side, the city skyline spreads behind a glass railing, a long planter and a flat deck square. On the east side, a weather station mast stands beside a wide parapet and a service door. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the stair door, moves the telescope from the wooden deck box to the wide parapet, then walks across the room, and exits through the service door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the stair door and deck box, the skyline and glass railing, then the weather mast and service door. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the rooftop terrace, facing the west side with the same framing as the earlier visit: a stair door opens beside a wooden deck box, with the end of the long planter at the right edge of the frame. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the stair door, empty-handed. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "sculpture_hall",
+      "video_prompts": [
+        "One continuous shot in the sculpture hall, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a tall doorway opens beside a square marble pedestal. On the north side, a giant marble statue stands in a niche behind a long display table and a round floor medallion. On the east side, a row of busts lines the wall above a low marble ledge and an exit arch. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the tall doorway, moves the rope stanchion from the square marble pedestal to the low marble ledge, then walks across the room, and exits through the exit arch. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the doorway and pedestal, the giant statue and display table, then the row of busts and exit arch. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the sculpture hall, facing the west side with the same framing as the earlier visit: a tall doorway opens beside a square marble pedestal, with the end of the display table at the right edge of the frame. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the tall doorway, empty-handed. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "rooftop_terrace",
+      "video_prompts": [
+        "One continuous shot in the rooftop terrace, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a stair door opens beside a wooden deck box. On the north side, the city skyline spreads behind a glass railing, a long planter and a flat deck square. On the east side, a weather station mast stands beside a wide parapet and a service door. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the stair door, picks up the bronze bust from the long planter edge and, carrying it, walks across the room, and exits through the service door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the stair door and deck box, the skyline and glass railing, then the weather mast and service door. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the rooftop terrace, facing the west side with the same framing as the earlier visit: a stair door opens beside a wooden deck box, with the end of the long planter at the right edge of the frame. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the stair door, empty-handed. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "museum_atrium",
+      "video_prompts": [
+        "One continuous shot in the museum atrium, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a ticket desk stands beside a low granite block, next to a side entrance. On the north side, a dinosaur skeleton towers behind a wide information plinth and a stone ledge. On the east side, a glass elevator rises beside a long white bench and the rooftop stairs. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the side entrance holding the bronze bust, carries the bronze bust to the low granite block and sets it there, lets go, then walks across the room, and exits through the rooftop stairs. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the ticket desk and granite block, the dinosaur skeleton and plinth, then the glass elevator and bench. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the museum atrium, facing the west side with the same framing as the earlier visit: a ticket desk stands beside a low granite block, next to a side entrance, with the tail of the dinosaur skeleton at the right edge of the frame. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the side entrance holding the bronze bust. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "rooftop_terrace",
+      "video_prompts": [
+        "One continuous shot in the rooftop terrace, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a stair door opens beside a wooden deck box. On the north side, the city skyline spreads behind a glass railing, a long planter and a flat deck square. On the east side, a weather station mast stands beside a wide parapet and a service door. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the stair door, moves the telescope from the wide parapet to the flat deck square, then walks across the room, and exits through the service door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the stair door and deck box, the skyline and glass railing, then the weather mast and service door. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the rooftop terrace, facing the west side with the same framing as the earlier visit: a stair door opens beside a wooden deck box, with the end of the long planter at the right edge of the frame. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the stair door, empty-handed. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "sculpture_hall",
+      "video_prompts": [
+        "One continuous shot in the sculpture hall, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a tall doorway opens beside a square marble pedestal. On the north side, a giant marble statue stands in a niche behind a long display table and a round floor medallion. On the east side, a row of busts lines the wall above a low marble ledge and an exit arch. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers. Leo enters through the tall doorway, moves the rope stanchion from the low marble ledge to the round floor medallion, then walks across the room, and exits through the exit arch. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Leo and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the doorway and pedestal, the giant statue and display table, then the row of busts and exit arch. One character, no other people, no cuts, bright skylight light."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the sculpture hall, facing the west side with the same framing as the earlier visit: a tall doorway opens beside a square marble pedestal, with the end of the display table at the right edge of the frame. Leo, a man in his twenties with curly black hair and a thin mustache, wearing a gray museum guide blazer, a light blue shirt, navy chinos and white sneakers, steps in through the tall doorway, empty-handed. Bright skylight light. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

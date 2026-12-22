@@ -1,0 +1,162 @@
+{
+  "story_name": "Exhibition Setup",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is community_hall (community hall), B is gallery_room (gallery room), C is foyer (foyer). Exactly two characters appear: Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes; and Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots. Track two objects: the framed watercolor (a small framed watercolor of a lighthouse) and the brass easel (a folding brass table easel); both start on the long oak table in A. Eleanor carries the framed watercolor to B's white plinth shelf and Felix the brass easel to C's marble ledge; then Felix brings the framed watercolor back to the right end of the long oak table while Eleanor moves the brass easel to B's white plinth shelf; finally Eleanor takes the framed watercolor and Felix the brass easel to C, where they set them on the marble ledge and the cushioned bench. Along the way Felix moves the guest book in A and the umbrella in C. Each prompt states only what its own shot does; every place keeps its fixed landmarks, no other people or duplicates appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "community_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the community hall, a long oak table stands in the middle, a stage with a red curtain is at the back, stacked folding chairs lean on the left wall, and a doorway is on the right. The framed watercolor sits on the left end of the long oak table and the brass easel on the right end of the long oak table. A leather guest book lies on the edge of the stage. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes; Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots. Eleanor picks up the framed watercolor from the left end of the long oak table and Felix picks up the brass easel from the right end of the long oak table; carrying them, the two leave through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the community hall, a long oak table stands in the middle, a stage with a red curtain is at the back, stacked folding chairs lean on the left wall, and a doorway is on the right. The framed watercolor sits on the left end of the long oak table and the brass easel on the right end of the long oak table. A leather guest book lies on the edge of the stage. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes; Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots, stand side by side at the table, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "gallery_room",
+      "video_prompts": [
+        "Fixed wide shot. In the gallery room, a white plinth shelf runs along the back wall under picture lights, a bench stands in the middle, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes. Eleanor steps in through the doorway holding the framed watercolor, sets it on the white plinth shelf and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the gallery room, a white plinth shelf runs along the back wall under picture lights, a bench stands in the middle, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes, steps in through the doorway holding the framed watercolor. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "foyer",
+      "video_prompts": [
+        "Fixed wide shot. In the foyer, a marble ledge runs below a tall window on the back wall, a cushioned bench stands on the left, a coat stand is in the corner, and a doorway is on the right. A long black umbrella leans against the coat stand. Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots. Felix steps in through the doorway holding the brass easel, sets it on the marble ledge and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the foyer, a marble ledge runs below a tall window on the back wall, a cushioned bench stands on the left, a coat stand is in the corner, and a doorway is on the right. A long black umbrella leans against the coat stand. Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots, steps in through the doorway holding the brass easel. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "community_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the community hall, a long oak table stands in the middle, a stage with a red curtain is at the back, stacked folding chairs lean on the left wall, and a doorway is on the right. Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots. Felix steps in through the doorway, moves the leather guest book from the edge of the stage to the middle of the long oak table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the community hall, a long oak table stands in the middle, a stage with a red curtain is at the back, stacked folding chairs lean on the left wall, and a doorway is on the right. Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "gallery_room",
+      "video_prompts": [
+        "Fixed wide shot. In the gallery room, a white plinth shelf runs along the back wall under picture lights, a bench stands in the middle, and a doorway is on the right. Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots. Felix steps in through the doorway, picks up the framed watercolor from the white plinth shelf and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the gallery room, a white plinth shelf runs along the back wall under picture lights, a bench stands in the middle, and a doorway is on the right. Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "foyer",
+      "video_prompts": [
+        "Fixed wide shot. In the foyer, a marble ledge runs below a tall window on the back wall, a cushioned bench stands on the left, a coat stand is in the corner, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes. Eleanor steps in through the doorway, picks up the brass easel from the marble ledge and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the foyer, a marble ledge runs below a tall window on the back wall, a cushioned bench stands on the left, a coat stand is in the corner, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "community_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the community hall, a long oak table stands in the middle, a stage with a red curtain is at the back, stacked folding chairs lean on the left wall, and a doorway is on the right. Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots. Felix steps in through the doorway holding the framed watercolor, sets it on the right end of the long oak table and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the community hall, a long oak table stands in the middle, a stage with a red curtain is at the back, stacked folding chairs lean on the left wall, and a doorway is on the right. Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots, steps in through the doorway holding the framed watercolor. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "gallery_room",
+      "video_prompts": [
+        "Fixed wide shot. In the gallery room, a white plinth shelf runs along the back wall under picture lights, a bench stands in the middle, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes. Eleanor steps in through the doorway holding the brass easel, sets it on the white plinth shelf and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the gallery room, a white plinth shelf runs along the back wall under picture lights, a bench stands in the middle, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes, steps in through the doorway holding the brass easel. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "foyer",
+      "video_prompts": [
+        "Fixed wide shot. In the foyer, a marble ledge runs below a tall window on the back wall, a cushioned bench stands on the left, a coat stand is in the corner, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes; Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots. Eleanor and Felix step in through the doorway together; Felix hangs the long black umbrella from against the coat stand onto one of its hooks while Eleanor watches, then both leave through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the foyer, a marble ledge runs below a tall window on the back wall, a cushioned bench stands on the left, a coat stand is in the corner, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes; Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots, step in through the doorway together, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "community_hall",
+      "video_prompts": [
+        "Fixed wide shot. In the community hall, a long oak table stands in the middle, a stage with a red curtain is at the back, stacked folding chairs lean on the left wall, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes. Eleanor steps in through the doorway, picks up the framed watercolor from the right end of the long oak table and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the community hall, a long oak table stands in the middle, a stage with a red curtain is at the back, stacked folding chairs lean on the left wall, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "gallery_room",
+      "video_prompts": [
+        "Fixed wide shot. In the gallery room, a white plinth shelf runs along the back wall under picture lights, a bench stands in the middle, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes; Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots. Eleanor, holding the framed watercolor, and Felix step in through the doorway together; Felix picks up the brass easel from the white plinth shelf, then both leave through the doorway carrying their objects. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the gallery room, a white plinth shelf runs along the back wall under picture lights, a bench stands in the middle, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes; Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots, step in through the doorway together, Eleanor holding the framed watercolor. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "foyer",
+      "video_prompts": [
+        "Fixed wide shot. In the foyer, a marble ledge runs below a tall window on the back wall, a cushioned bench stands on the left, a coat stand is in the corner, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes; Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots. Eleanor and Felix step in through the doorway together carrying the framed watercolor and the brass easel; Eleanor sets the framed watercolor on the marble ledge and Felix sets the brass easel on the cushioned bench; both let go and stand side by side. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the foyer, a marble ledge runs below a tall window on the back wall, a cushioned bench stands on the left, a coat stand is in the corner, and a doorway is on the right. Eleanor, a woman in her seventies with white hair in a braided crown, wearing wire-rimmed spectacles, a heather-gray wool shawl over a navy dress and burgundy flat shoes; Felix, a man in his thirties with messy dark-brown hair and round wire glasses, wearing a brown corduroy blazer over a cream turtleneck, black jeans and suede boots, step in through the doorway together, Eleanor holding the framed watercolor and Felix holding the brass easel. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

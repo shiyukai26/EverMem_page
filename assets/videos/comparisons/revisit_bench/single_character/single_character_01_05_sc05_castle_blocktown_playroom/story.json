@@ -1,0 +1,162 @@
+{
+  "story_name": "Castle Blocktown Playroom",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is craft_room (craft room), B is playroom (playroom), C is laundry_room (laundry room). Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, is the only person and keeps the same look throughout. In A, the cardboard castle is worked on at every visit: towers first, then gray paint, then it is moved to the top of the white bookshelf, then paper flags. In B, the play mat collects one more kind of item at every visit: block houses, toy road, toy trees, toy cars. In C, one loose object is put away at every visit. Each prompt states only what its own shot does; everything added or moved before must stay exactly as it was. Fixed furniture never changes, no other people appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "craft_room",
+      "video_prompts": [
+        "Fixed wide shot. In the craft room, a low craft table stands on the left, a tall white bookshelf stands at the back, a window with blue blinds is on the right side of the back wall, and a doorway is on the right. A large flat cardboard box lies on the craft table. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, folds the cardboard into a castle with four square towers on the craft table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the craft room, a low craft table stands on the left, a tall white bookshelf stands at the back, a window with blue blinds is on the right side of the back wall, and a doorway is on the right. A large flat cardboard box lies on the craft table. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "playroom",
+      "video_prompts": [
+        "Fixed wide shot. In the playroom, a large square play mat covers the floor on the left, a red beanbag sits at the back, a toy chest stands against the back wall, and a doorway is on the right. Nothing stands on the play mat. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, builds three small houses from wooden blocks on the play mat, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the playroom, a large square play mat covers the floor on the left, a red beanbag sits at the back, a toy chest stands against the back wall, and a doorway is on the right. Nothing stands on the play mat. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "laundry_room",
+      "video_prompts": [
+        "Fixed wide shot. In the laundry room, a white washing machine stands on the left, a folding counter runs along the back wall under open shelves, an ironing board leans in the corner, and a doorway is on the right. A laundry basket sits in the middle of the floor, a bottle of detergent stands on the washing machine, a folded stack of towels lies on the floor by the counter, and a lint brush lies on the counter. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, carries the laundry basket from the middle of the floor to beside the washing machine, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the laundry room, a white washing machine stands on the left, a folding counter runs along the back wall under open shelves, an ironing board leans in the corner, and a doorway is on the right. A laundry basket sits in the middle of the floor, a bottle of detergent stands on the washing machine, a folded stack of towels lies on the floor by the counter, and a lint brush lies on the counter. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "craft_room",
+      "video_prompts": [
+        "Fixed wide shot. In the craft room, a low craft table stands on the left, a tall white bookshelf stands at the back, a window with blue blinds is on the right side of the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, paints the walls of the cardboard castle gray, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the craft room, a low craft table stands on the left, a tall white bookshelf stands at the back, a window with blue blinds is on the right side of the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "playroom",
+      "video_prompts": [
+        "Fixed wide shot. In the playroom, a large square play mat covers the floor on the left, a red beanbag sits at the back, a toy chest stands against the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, lays a toy road between the block houses on the play mat, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the playroom, a large square play mat covers the floor on the left, a red beanbag sits at the back, a toy chest stands against the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "laundry_room",
+      "video_prompts": [
+        "Fixed wide shot. In the laundry room, a white washing machine stands on the left, a folding counter runs along the back wall under open shelves, an ironing board leans in the corner, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, moves the bottle of detergent from the washing machine to the open shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the laundry room, a white washing machine stands on the left, a folding counter runs along the back wall under open shelves, an ironing board leans in the corner, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "craft_room",
+      "video_prompts": [
+        "Fixed wide shot. In the craft room, a low craft table stands on the left, a tall white bookshelf stands at the back, a window with blue blinds is on the right side of the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, lifts the cardboard castle off the craft table and sets it on top of the white bookshelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the craft room, a low craft table stands on the left, a tall white bookshelf stands at the back, a window with blue blinds is on the right side of the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "playroom",
+      "video_prompts": [
+        "Fixed wide shot. In the playroom, a large square play mat covers the floor on the left, a red beanbag sits at the back, a toy chest stands against the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, stands a row of toy trees along the toy road, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the playroom, a large square play mat covers the floor on the left, a red beanbag sits at the back, a toy chest stands against the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "laundry_room",
+      "video_prompts": [
+        "Fixed wide shot. In the laundry room, a white washing machine stands on the left, a folding counter runs along the back wall under open shelves, an ironing board leans in the corner, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, lifts the stack of towels from the floor onto the folding counter, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the laundry room, a white washing machine stands on the left, a folding counter runs along the back wall under open shelves, an ironing board leans in the corner, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "craft_room",
+      "video_prompts": [
+        "Fixed wide shot. In the craft room, a low craft table stands on the left, a tall white bookshelf stands at the back, a window with blue blinds is on the right side of the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, sticks small paper flags on the towers of the cardboard castle, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the craft room, a low craft table stands on the left, a tall white bookshelf stands at the back, a window with blue blinds is on the right side of the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "playroom",
+      "video_prompts": [
+        "Fixed wide shot. In the playroom, a large square play mat covers the floor on the left, a red beanbag sits at the back, a toy chest stands against the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, parks three toy cars on the toy road, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the playroom, a large square play mat covers the floor on the left, a red beanbag sits at the back, a toy chest stands against the back wall, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "laundry_room",
+      "video_prompts": [
+        "Fixed wide shot. In the laundry room, a white washing machine stands on the left, a folding counter runs along the back wall under open shelves, an ironing board leans in the corner, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers. Ben steps in through the doorway, puts the lint brush from the counter onto the upper shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the laundry room, a white washing machine stands on the left, a folding counter runs along the back wall under open shelves, an ironing board leans in the corner, and a doorway is on the right. Ben, a man in his thirties with short blond hair, wearing a gray denim shirt, olive chinos and tan sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

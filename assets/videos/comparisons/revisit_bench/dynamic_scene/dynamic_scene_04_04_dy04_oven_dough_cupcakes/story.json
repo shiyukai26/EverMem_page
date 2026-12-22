@@ -1,0 +1,162 @@
+{
+  "story_name": "Oven Dough Cupcakes",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is bakery_kitchen (bakery kitchen), B is prep_room (prep room), C is shop_front (shop front). Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, is the only person and keeps the same look throughout. In A, Greta sets something going that runs on its own (the six rolls baking in the deck oven) and stops it at the last visit; in B, Greta starts a second one (the dough rising in the glass bowl) and stops it at the third visit; in C, Greta does a task step by step while people and bicycles passing on the street keeps moving by itself. Whatever runs on its own keeps running while nobody watches, and what was stopped or done stays as it was left. Each prompt states only what its own shot does; every place keeps its fixed landmarks, no other people appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "bakery_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the bakery kitchen, a black deck oven with a wide glass window stands on the left, a steel worktable is in the middle, racks of trays stand at the back, and a doorway is on the right. A tray of six pale raw rolls sits on the worktable, and the oven is dark. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, slides the tray of pale rolls into the oven, closes the glass door and switches on the oven light, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bakery kitchen, a black deck oven with a wide glass window stands on the left, a steel worktable is in the middle, racks of trays stand at the back, and a doorway is on the right. A tray of six pale raw rolls sits on the worktable, and the oven is dark. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "prep_room",
+      "video_prompts": [
+        "Fixed wide shot. In the prep room, a wooden counter with a large glass mixing bowl runs along the back wall, a flour bin stands on the left, a radiator is on the right, and a doorway is on the right. A ball of pale dough sits in the bottom of the glass bowl, beside a roll of clear plastic wrap. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, covers the glass bowl of dough with clear plastic wrap and sets it by the warm radiator, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the prep room, a wooden counter with a large glass mixing bowl runs along the back wall, a flour bin stands on the left, a radiator is on the right, and a doorway is on the right. A ball of pale dough sits in the bottom of the glass bowl, beside a roll of clear plastic wrap. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "shop_front",
+      "video_prompts": [
+        "Fixed wide shot. At the shop front, a glass display stand stands on the left, a large shop window looks onto the street at the back, a cash register is on the right, and a doorway is on the right. Four cupcakes wait on a tray on the register counter. People and bicycles pass along the street outside. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, places the vanilla cupcake on the glass display stand, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop front, a glass display stand stands on the left, a large shop window looks onto the street at the back, a cash register is on the right, and a doorway is on the right. Four cupcakes wait on a tray on the register counter. People and bicycles pass along the street outside. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "bakery_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the bakery kitchen, a black deck oven with a wide glass window stands on the left, a steel worktable is in the middle, racks of trays stand at the back, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, hangs a pair of red oven mitts on the oven handle, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bakery kitchen, a black deck oven with a wide glass window stands on the left, a steel worktable is in the middle, racks of trays stand at the back, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "prep_room",
+      "video_prompts": [
+        "Fixed wide shot. In the prep room, a wooden counter with a large glass mixing bowl runs along the back wall, a flour bin stands on the left, a radiator is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, lays a wooden rolling pin on the counter, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the prep room, a wooden counter with a large glass mixing bowl runs along the back wall, a flour bin stands on the left, a radiator is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "shop_front",
+      "video_prompts": [
+        "Fixed wide shot. At the shop front, a glass display stand stands on the left, a large shop window looks onto the street at the back, a cash register is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, places the chocolate cupcake on the glass display stand, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop front, a glass display stand stands on the left, a large shop window looks onto the street at the back, a cash register is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "bakery_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the bakery kitchen, a black deck oven with a wide glass window stands on the left, a steel worktable is in the middle, racks of trays stand at the back, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, sets a wire cooling rack on the worktable, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bakery kitchen, a black deck oven with a wide glass window stands on the left, a steel worktable is in the middle, racks of trays stand at the back, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "prep_room",
+      "video_prompts": [
+        "Fixed wide shot. In the prep room, a wooden counter with a large glass mixing bowl runs along the back wall, a flour bin stands on the left, a radiator is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, peels the plastic wrap off the bowl and punches down the dough, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the prep room, a wooden counter with a large glass mixing bowl runs along the back wall, a flour bin stands on the left, a radiator is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "shop_front",
+      "video_prompts": [
+        "Fixed wide shot. At the shop front, a glass display stand stands on the left, a large shop window looks onto the street at the back, a cash register is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, places the strawberry cupcake on the glass display stand, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop front, a glass display stand stands on the left, a large shop window looks onto the street at the back, a cash register is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "bakery_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the bakery kitchen, a black deck oven with a wide glass window stands on the left, a steel worktable is in the middle, racks of trays stand at the back, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, opens the oven and takes out the tray of rolls, setting it on the worktable, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bakery kitchen, a black deck oven with a wide glass window stands on the left, a steel worktable is in the middle, racks of trays stand at the back, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "prep_room",
+      "video_prompts": [
+        "Fixed wide shot. In the prep room, a wooden counter with a large glass mixing bowl runs along the back wall, a flour bin stands on the left, a radiator is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, sets a steel flour scoop on top of the flour bin, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the prep room, a wooden counter with a large glass mixing bowl runs along the back wall, a flour bin stands on the left, a radiator is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "shop_front",
+      "video_prompts": [
+        "Fixed wide shot. At the shop front, a glass display stand stands on the left, a large shop window looks onto the street at the back, a cash register is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs. Greta steps in through the doorway, places the lemon cupcake on the glass display stand, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop front, a glass display stand stands on the left, a large shop window looks onto the street at the back, a cash register is on the right, and a doorway is on the right. Greta, a woman in her fifties with blond hair in a bun, wearing a blue-striped apron over a white blouse, black trousers and clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

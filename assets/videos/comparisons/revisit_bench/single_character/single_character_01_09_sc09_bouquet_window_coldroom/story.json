@@ -1,0 +1,162 @@
+{
+  "story_name": "Bouquet Window Coldroom",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is flower_shop (flower shop), B is shop_window (shop window), C is cold_room (cold room). Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, is the only person and keeps the same look throughout. In A, the bouquet is worked on at every visit: roses first, then eucalyptus, then it is moved to the desk beside the cash register, then ribbon. In B, the window platform collects one more kind of item at every visit: potted ferns, watering can, sunflowers, chalk sign. In C, one loose object is put away at every visit. Each prompt states only what its own shot does; everything added or moved before must stay exactly as it was. Fixed furniture never changes, no other people appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "flower_shop",
+      "video_prompts": [
+        "Fixed wide shot. In the flower shop, a long wooden work counter stands on the left, a tall glass display cabinet stands at the back, a cash register sits on a small desk on the right, and a doorway is on the right. An empty clear glass vase of water stands on the work counter. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, arranges a bunch of pink roses in the glass vase on the work counter, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the flower shop, a long wooden work counter stands on the left, a tall glass display cabinet stands at the back, a cash register sits on a small desk on the right, and a doorway is on the right. An empty clear glass vase of water stands on the work counter. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "shop_window",
+      "video_prompts": [
+        "Fixed wide shot. At the shop window, a wide low display platform stands behind the glass, a wooden ladder shelf leans on the left, a hanging sign is above, and a doorway is on the right. Nothing stands on the low display platform. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, sets two potted ferns on the display platform, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop window, a wide low display platform stands behind the glass, a wooden ladder shelf leans on the left, a hanging sign is above, and a doorway is on the right. Nothing stands on the low display platform. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "cold_room",
+      "video_prompts": [
+        "Fixed wide shot. In the cold room, metal racks of flower buckets line the left wall, a stainless-steel table stands at the back, a thermometer hangs on the back wall, and a doorway is on the right. A roll of brown paper lies on the floor, a pair of scissors sits on a bucket rim, a cardboard box of ribbons sits by the doorway, and a spray mister stands on the floor beside the table. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, lifts the roll of brown paper from the floor onto the steel table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the cold room, metal racks of flower buckets line the left wall, a stainless-steel table stands at the back, a thermometer hangs on the back wall, and a doorway is on the right. A roll of brown paper lies on the floor, a pair of scissors sits on a bucket rim, a cardboard box of ribbons sits by the doorway, and a spray mister stands on the floor beside the table. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "flower_shop",
+      "video_prompts": [
+        "Fixed wide shot. In the flower shop, a long wooden work counter stands on the left, a tall glass display cabinet stands at the back, a cash register sits on a small desk on the right, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, tucks sprigs of eucalyptus between the roses in the vase, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the flower shop, a long wooden work counter stands on the left, a tall glass display cabinet stands at the back, a cash register sits on a small desk on the right, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "shop_window",
+      "video_prompts": [
+        "Fixed wide shot. At the shop window, a wide low display platform stands behind the glass, a wooden ladder shelf leans on the left, a hanging sign is above, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, places a copper watering can between the ferns, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop window, a wide low display platform stands behind the glass, a wooden ladder shelf leans on the left, a hanging sign is above, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "cold_room",
+      "video_prompts": [
+        "Fixed wide shot. In the cold room, metal racks of flower buckets line the left wall, a stainless-steel table stands at the back, a thermometer hangs on the back wall, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, takes the scissors off the bucket rim and hangs them on a hook beside the thermometer, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the cold room, metal racks of flower buckets line the left wall, a stainless-steel table stands at the back, a thermometer hangs on the back wall, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "flower_shop",
+      "video_prompts": [
+        "Fixed wide shot. In the flower shop, a long wooden work counter stands on the left, a tall glass display cabinet stands at the back, a cash register sits on a small desk on the right, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, carries the vase of flowers from the work counter to the desk beside the cash register, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the flower shop, a long wooden work counter stands on the left, a tall glass display cabinet stands at the back, a cash register sits on a small desk on the right, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "shop_window",
+      "video_prompts": [
+        "Fixed wide shot. At the shop window, a wide low display platform stands behind the glass, a wooden ladder shelf leans on the left, a hanging sign is above, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, stands a bucket of sunflowers at the back of the platform, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop window, a wide low display platform stands behind the glass, a wooden ladder shelf leans on the left, a hanging sign is above, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "cold_room",
+      "video_prompts": [
+        "Fixed wide shot. In the cold room, metal racks of flower buckets line the left wall, a stainless-steel table stands at the back, a thermometer hangs on the back wall, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, carries the box of ribbons from the doorway to the end of the steel table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the cold room, metal racks of flower buckets line the left wall, a stainless-steel table stands at the back, a thermometer hangs on the back wall, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "flower_shop",
+      "video_prompts": [
+        "Fixed wide shot. In the flower shop, a long wooden work counter stands on the left, a tall glass display cabinet stands at the back, a cash register sits on a small desk on the right, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, ties a satin ribbon around the neck of the vase on the desk, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the flower shop, a long wooden work counter stands on the left, a tall glass display cabinet stands at the back, a cash register sits on a small desk on the right, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "shop_window",
+      "video_prompts": [
+        "Fixed wide shot. At the shop window, a wide low display platform stands behind the glass, a wooden ladder shelf leans on the left, a hanging sign is above, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, props a small chalk sign at the front of the platform, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "At the shop window, a wide low display platform stands behind the glass, a wooden ladder shelf leans on the left, a hanging sign is above, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "cold_room",
+      "video_prompts": [
+        "Fixed wide shot. In the cold room, metal racks of flower buckets line the left wall, a stainless-steel table stands at the back, a thermometer hangs on the back wall, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers. Priya steps in through the doorway, puts the spray mister from the floor onto the top rack, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the cold room, metal racks of flower buckets line the left wall, a stainless-steel table stands at the back, a thermometer hangs on the back wall, and a doorway is on the right. Priya, a woman in her thirties with long dark hair in a low ponytail, wearing a mustard cardigan, a green florist's apron, black jeans and white sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

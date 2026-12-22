@@ -1,0 +1,162 @@
+{
+  "story_name": "Music School",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is rehearsal_room (rehearsal room), B is practice_room (practice room), C is recital_lobby (recital lobby). Exactly two characters appear: Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots; and Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes. Track two objects: the violin case (a black violin case with a red lining) and the metronome (a wooden pyramid metronome); both start on the music stand table in A. Mira carries the violin case to B's varnished shelf and Samuel the metronome to C's marble ledge; then Samuel brings the violin case back to the right end of the music stand table while Mira moves the metronome to B's varnished shelf; finally Mira takes the violin case and Samuel the metronome to C, where they set them on the marble ledge and the velvet bench. Along the way Samuel moves the sheet music in A and the program stack in C. Each prompt states only what its own shot does; every place keeps its fixed landmarks, no other people or duplicates appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "rehearsal_room",
+      "video_prompts": [
+        "Fixed wide shot. In the rehearsal room, a long music stand table stands in the middle, a grand piano stands on the left, acoustic panels cover the back wall, and a doorway is on the right. The violin case sits on the left end of the music stand table and the metronome on the right end of the music stand table. A stack of sheet music lies on the piano lid. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots; Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes. Mira picks up the violin case from the left end of the music stand table and Samuel picks up the metronome from the right end of the music stand table; carrying them, the two leave through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the rehearsal room, a long music stand table stands in the middle, a grand piano stands on the left, acoustic panels cover the back wall, and a doorway is on the right. The violin case sits on the left end of the music stand table and the metronome on the right end of the music stand table. A stack of sheet music lies on the piano lid. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots; Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes, stand side by side at the table, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "practice_room",
+      "video_prompts": [
+        "Fixed wide shot. In the practice room, a varnished shelf runs along the back wall under a small window, a cello rests on a stand on the left, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots. Mira steps in through the doorway holding the violin case, sets it on the varnished shelf and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the practice room, a varnished shelf runs along the back wall under a small window, a cello rests on a stand on the left, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots, steps in through the doorway holding the violin case. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "recital_lobby",
+      "video_prompts": [
+        "Fixed wide shot. In the recital lobby, a marble ledge runs below concert posters on the back wall, a velvet bench stands on the left, a ticket desk is on the right, and a doorway is on the right. A stack of printed concert programs sits on the floor by the ticket desk. Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes. Samuel steps in through the doorway holding the metronome, sets it on the marble ledge and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the recital lobby, a marble ledge runs below concert posters on the back wall, a velvet bench stands on the left, a ticket desk is on the right, and a doorway is on the right. A stack of printed concert programs sits on the floor by the ticket desk. Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes, steps in through the doorway holding the metronome. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "rehearsal_room",
+      "video_prompts": [
+        "Fixed wide shot. In the rehearsal room, a long music stand table stands in the middle, a grand piano stands on the left, acoustic panels cover the back wall, and a doorway is on the right. Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes. Samuel steps in through the doorway, moves the stack of sheet music from the piano lid to the table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the rehearsal room, a long music stand table stands in the middle, a grand piano stands on the left, acoustic panels cover the back wall, and a doorway is on the right. Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "practice_room",
+      "video_prompts": [
+        "Fixed wide shot. In the practice room, a varnished shelf runs along the back wall under a small window, a cello rests on a stand on the left, and a doorway is on the right. Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes. Samuel steps in through the doorway, picks up the violin case from the varnished shelf and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the practice room, a varnished shelf runs along the back wall under a small window, a cello rests on a stand on the left, and a doorway is on the right. Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "recital_lobby",
+      "video_prompts": [
+        "Fixed wide shot. In the recital lobby, a marble ledge runs below concert posters on the back wall, a velvet bench stands on the left, a ticket desk is on the right, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots. Mira steps in through the doorway, picks up the metronome from the marble ledge and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the recital lobby, a marble ledge runs below concert posters on the back wall, a velvet bench stands on the left, a ticket desk is on the right, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "rehearsal_room",
+      "video_prompts": [
+        "Fixed wide shot. In the rehearsal room, a long music stand table stands in the middle, a grand piano stands on the left, acoustic panels cover the back wall, and a doorway is on the right. Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes. Samuel steps in through the doorway holding the violin case, sets it on the right end of the music stand table and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the rehearsal room, a long music stand table stands in the middle, a grand piano stands on the left, acoustic panels cover the back wall, and a doorway is on the right. Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes, steps in through the doorway holding the violin case. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "practice_room",
+      "video_prompts": [
+        "Fixed wide shot. In the practice room, a varnished shelf runs along the back wall under a small window, a cello rests on a stand on the left, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots. Mira steps in through the doorway holding the metronome, sets it on the varnished shelf and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the practice room, a varnished shelf runs along the back wall under a small window, a cello rests on a stand on the left, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots, steps in through the doorway holding the metronome. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "recital_lobby",
+      "video_prompts": [
+        "Fixed wide shot. In the recital lobby, a marble ledge runs below concert posters on the back wall, a velvet bench stands on the left, a ticket desk is on the right, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots; Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes. Mira and Samuel step in through the doorway together; Samuel lifts the stack of programs from the floor onto the ticket desk while Mira watches, then both leave through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the recital lobby, a marble ledge runs below concert posters on the back wall, a velvet bench stands on the left, a ticket desk is on the right, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots; Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes, step in through the doorway together, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "rehearsal_room",
+      "video_prompts": [
+        "Fixed wide shot. In the rehearsal room, a long music stand table stands in the middle, a grand piano stands on the left, acoustic panels cover the back wall, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots. Mira steps in through the doorway, picks up the violin case from the right end of the music stand table and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the rehearsal room, a long music stand table stands in the middle, a grand piano stands on the left, acoustic panels cover the back wall, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "practice_room",
+      "video_prompts": [
+        "Fixed wide shot. In the practice room, a varnished shelf runs along the back wall under a small window, a cello rests on a stand on the left, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots; Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes. Mira, holding the violin case, and Samuel step in through the doorway together; Samuel picks up the metronome from the varnished shelf, then both leave through the doorway carrying their objects. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the practice room, a varnished shelf runs along the back wall under a small window, a cello rests on a stand on the left, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots; Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes, step in through the doorway together, Mira holding the violin case. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "recital_lobby",
+      "video_prompts": [
+        "Fixed wide shot. In the recital lobby, a marble ledge runs below concert posters on the back wall, a velvet bench stands on the left, a ticket desk is on the right, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots; Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes. Mira and Samuel step in through the doorway together carrying the violin case and the metronome; Mira sets the violin case on the marble ledge and Samuel sets the metronome on the velvet bench; both let go and stand side by side. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the recital lobby, a marble ledge runs below concert posters on the back wall, a velvet bench stands on the left, a ticket desk is on the right, and a doorway is on the right. Mira, a woman in her twenties with long straight black hair, wearing a cream blouse, a long plaid skirt and brown ankle boots; Samuel, a man in his fifties with gray curly hair and a mustache, wearing a dark green blazer, a black turtleneck, gray trousers and black shoes, step in through the doorway together, Mira holding the violin case and Samuel holding the metronome. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

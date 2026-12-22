@@ -1,0 +1,162 @@
+{
+  "story_name": "School Gym Courtyard",
+  "story_overview": "Twelve single-shot scenes on route A,B,A,C,B,A,C,B,C,A,C,B: A is school_hall (school hall), B is gymnasium (gymnasium), C is school_courtyard (school courtyard). Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, is the only person and keeps the same look throughout. Every shot uses the same camera motion: the camera stands at one fixed tripod position at the middle of the place's south side, starts facing the west side, and pans in place slowly and continuously about 180 degrees from west through north to east, following Grace; it never translates, dollies, orbits, tilts, or zooms. Each place has distinctive fixed landmarks on its west, north and east sides, revealed in that order by every pan; the person always enters by the west entrance and leaves by the east exit, and nothing is ever hidden behind anything. Track the trophy cup (a gold trophy cup) and the bag of balls (a mesh bag of orange basketballs), both starting in A: the trophy cup goes to B and comes back to the long trophy shelf, the bag of balls goes to C and comes back to the low wooden riser. The vaulting box in B and the bench planter in C are each moved twice. Each prompt states only what its own shot does, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "school_hall",
+      "video_prompts": [
+        "One continuous shot in a large school assembly hall, from one fixed tripod position at the middle of the south side. On the west side, a piano stands beside a low wooden riser, next to a side door. On the north side, a stage with blue curtains rises behind a lectern and a wide stage step. On the east side, tall windows line the wall above a long trophy shelf, next to the double doors. The trophy cup sits on the low wooden riser, and the bag of balls sits on the wide stage step. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the side door, picks up the trophy cup from the low wooden riser and, carrying it, walks across the room, and exits through the double doors. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the piano and riser, the stage and lectern, then the tall windows and trophy shelf. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a large school assembly hall, facing the west side: a piano stands beside a low wooden riser, next to a side door, with the corner of the stage at the right edge of the frame. The trophy cup sits on the low wooden riser. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the side door, empty-handed. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "gymnasium",
+      "video_prompts": [
+        "One continuous shot in a wooden-floored gymnasium, from one fixed tripod position at the middle of the south side. On the west side, a climbing wall rises beside a blue gym mat. On the north side, a basketball hoop hangs over the court beside a scoreboard, a team bench and a center circle. On the east side, wall bars stand beside a low wooden box and the changing room door. The vaulting box stands on the blue gym mat. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the hall door holding the trophy cup, carries the trophy cup to the team bench and sets it there, lets go, then walks across the room, and exits through the changing room door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the climbing wall and gym mat, the basketball hoop and scoreboard, then the wall bars and changing room door. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a wooden-floored gymnasium, facing the west side: a climbing wall rises beside a blue gym mat, with the end of the team bench at the right edge of the frame. The vaulting box stands on the blue gym mat. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the hall door holding the trophy cup. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "school_hall",
+      "video_prompts": [
+        "One continuous shot in the school hall, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a piano stands beside a low wooden riser, next to a side door. On the north side, a stage with blue curtains rises behind a lectern and a wide stage step. On the east side, tall windows line the wall above a long trophy shelf, next to the double doors. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the side door, picks up the bag of balls from the wide stage step and, carrying it, walks across the room, and exits through the double doors. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the piano and riser, the stage and lectern, then the tall windows and trophy shelf. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the school hall, facing the west side with the same framing as the earlier visit: a piano stands beside a low wooden riser, next to a side door, with the corner of the stage at the right edge of the frame. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the side door, empty-handed. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "school_courtyard",
+      "video_prompts": [
+        "One continuous shot in a sunny school courtyard, from one fixed tripod position at the middle of the south side. On the west side, a corridor door opens beside a painted hopscotch square. On the north side, a big oak tree shades a round picnic table, a bike rack and a flagpole base. On the east side, a mural wall stands beside a low concrete ledge and the playground gate. The bench planter stands on the painted hopscotch square. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the corridor door holding the bag of balls, carries the bag of balls to the round picnic table and sets it there, lets go, then walks across the room, and exits through the playground gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the corridor door and hopscotch, the oak tree, picnic table and bike rack, then the mural wall and gate. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a sunny school courtyard, facing the west side: a corridor door opens beside a painted hopscotch square, with the edge of the picnic table at the right edge of the frame. The bench planter stands on the painted hopscotch square. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the corridor door holding the bag of balls. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "gymnasium",
+      "video_prompts": [
+        "One continuous shot in the gymnasium, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a climbing wall rises beside a blue gym mat. On the north side, a basketball hoop hangs over the court beside a scoreboard, a team bench and a center circle. On the east side, wall bars stand beside a low wooden box and the changing room door. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the hall door, picks up the trophy cup from the team bench and, carrying it, walks across the room, and exits through the changing room door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the climbing wall and gym mat, the basketball hoop and scoreboard, then the wall bars and changing room door. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the gymnasium, facing the west side with the same framing as the earlier visit: a climbing wall rises beside a blue gym mat, with the end of the team bench at the right edge of the frame. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the hall door, empty-handed. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "school_hall",
+      "video_prompts": [
+        "One continuous shot in the school hall, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a piano stands beside a low wooden riser, next to a side door. On the north side, a stage with blue curtains rises behind a lectern and a wide stage step. On the east side, tall windows line the wall above a long trophy shelf, next to the double doors. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the side door holding the trophy cup, carries the trophy cup to the long trophy shelf and sets it there, lets go, then walks across the room, and exits through the double doors. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the piano and riser, the stage and lectern, then the tall windows and trophy shelf. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the school hall, facing the west side with the same framing as the earlier visit: a piano stands beside a low wooden riser, next to a side door, with the corner of the stage at the right edge of the frame. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the side door holding the trophy cup. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "school_courtyard",
+      "video_prompts": [
+        "One continuous shot in the school courtyard, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a corridor door opens beside a painted hopscotch square. On the north side, a big oak tree shades a round picnic table, a bike rack and a flagpole base. On the east side, a mural wall stands beside a low concrete ledge and the playground gate. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the corridor door, moves the bench planter from the painted hopscotch square to the low concrete ledge, then walks across the room, and exits through the playground gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the corridor door and hopscotch, the oak tree, picnic table and bike rack, then the mural wall and gate. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the school courtyard, facing the west side with the same framing as the earlier visit: a corridor door opens beside a painted hopscotch square, with the edge of the picnic table at the right edge of the frame. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the corridor door, empty-handed. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "gymnasium",
+      "video_prompts": [
+        "One continuous shot in the gymnasium, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a climbing wall rises beside a blue gym mat. On the north side, a basketball hoop hangs over the court beside a scoreboard, a team bench and a center circle. On the east side, wall bars stand beside a low wooden box and the changing room door. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the hall door, moves the vaulting box from the blue gym mat to the low wooden box, then walks across the room, and exits through the changing room door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the climbing wall and gym mat, the basketball hoop and scoreboard, then the wall bars and changing room door. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the gymnasium, facing the west side with the same framing as the earlier visit: a climbing wall rises beside a blue gym mat, with the end of the team bench at the right edge of the frame. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the hall door, empty-handed. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "school_courtyard",
+      "video_prompts": [
+        "One continuous shot in the school courtyard, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a corridor door opens beside a painted hopscotch square. On the north side, a big oak tree shades a round picnic table, a bike rack and a flagpole base. On the east side, a mural wall stands beside a low concrete ledge and the playground gate. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the corridor door, picks up the bag of balls from the round picnic table and, carrying it, walks across the room, and exits through the playground gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the corridor door and hopscotch, the oak tree, picnic table and bike rack, then the mural wall and gate. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the school courtyard, facing the west side with the same framing as the earlier visit: a corridor door opens beside a painted hopscotch square, with the edge of the picnic table at the right edge of the frame. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the corridor door, empty-handed. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "school_hall",
+      "video_prompts": [
+        "One continuous shot in the school hall, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a piano stands beside a low wooden riser, next to a side door. On the north side, a stage with blue curtains rises behind a lectern and a wide stage step. On the east side, tall windows line the wall above a long trophy shelf, next to the double doors. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the side door holding the bag of balls, carries the bag of balls to the low wooden riser and sets it there, lets go, then walks across the room, and exits through the double doors. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the piano and riser, the stage and lectern, then the tall windows and trophy shelf. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the school hall, facing the west side with the same framing as the earlier visit: a piano stands beside a low wooden riser, next to a side door, with the corner of the stage at the right edge of the frame. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the side door holding the bag of balls. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "school_courtyard",
+      "video_prompts": [
+        "One continuous shot in the school courtyard, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a corridor door opens beside a painted hopscotch square. On the north side, a big oak tree shades a round picnic table, a bike rack and a flagpole base. On the east side, a mural wall stands beside a low concrete ledge and the playground gate. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the corridor door, moves the bench planter from the low concrete ledge to the flagpole base, then walks across the room, and exits through the playground gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the corridor door and hopscotch, the oak tree, picnic table and bike rack, then the mural wall and gate. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the school courtyard, facing the west side with the same framing as the earlier visit: a corridor door opens beside a painted hopscotch square, with the edge of the picnic table at the right edge of the frame. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the corridor door, empty-handed. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "gymnasium",
+      "video_prompts": [
+        "One continuous shot in the gymnasium, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a climbing wall rises beside a blue gym mat. On the north side, a basketball hoop hangs over the court beside a scoreboard, a team bench and a center circle. On the east side, wall bars stand beside a low wooden box and the changing room door. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers. Grace enters through the hall door, moves the vaulting box from the low wooden box to the center circle, then walks across the room, and exits through the changing room door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Grace and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the climbing wall and gym mat, the basketball hoop and scoreboard, then the wall bars and changing room door. One character, no other people, no cuts, bright daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the gymnasium, facing the west side with the same framing as the earlier visit: a climbing wall rises beside a blue gym mat, with the end of the team bench at the right edge of the frame. Grace, a woman in her forties with short gray-streaked hair, wearing a red school tracksuit, a whistle on a lanyard and white trainers, steps in through the hall door, empty-handed. Bright daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

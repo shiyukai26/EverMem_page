@@ -1,0 +1,162 @@
+{
+  "story_name": "Lab Gallery Courtyard",
+  "story_overview": "Twelve single-shot scenes on route A,B,A,C,B,A,C,B,C,A,C,B: A is research_lab (research lab), B is science_gallery (science gallery), C is courtyard (courtyard). Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, is the only person and keeps the same look throughout. Every shot uses the same camera motion: the camera stands at one fixed tripod position at the middle of the place's south side, starts facing the west side, and pans in place slowly and continuously about 180 degrees from west through north to east, following Ingrid; it never translates, dollies, orbits, tilts, or zooms. Each place has distinctive fixed landmarks on its west, north and east sides, revealed in that order by every pan; the person always enters by the west entrance and leaves by the east exit, and nothing is ever hidden behind anything. Track the glass globe (a clear glass globe on a brass stand) and the specimen jar (a tall glass specimen jar with a green lid), both starting in A: the glass globe goes to B and comes back to the white side counter, the specimen jar goes to C and comes back to the low steel cart. The display stool in B and the stone planter in C are each moved twice. Each prompt states only what its own shot does, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "research_lab",
+      "video_prompts": [
+        "One continuous shot in a bright research lab, from one fixed tripod position at the middle of the south side. On the west side, a fume hood stands beside a low steel cart, next to a glass door in the west wall. On the north side, a long lab bench with microscopes stands under a periodic table chart, beside a short steel shelf. On the east side, a tall window looks over the trees above a white side counter, next to a gray steel door. The glass globe sits on the low steel cart, and the specimen jar sits on the short steel shelf. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the glass door, picks up the glass globe from the low steel cart and, carrying it, walks across the room, and exits through the gray steel door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the fume hood and steel cart, the lab bench and periodic table, then the tall window and side counter. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a bright research lab, facing the west side: a fume hood stands beside a low steel cart, next to a glass door in the west wall, with the west end of the lab bench at the right edge of the frame. The glass globe sits on the low steel cart. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the glass door, empty-handed. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "science_gallery",
+      "video_prompts": [
+        "One continuous shot in a high white science gallery, from one fixed tripod position at the middle of the south side. On the west side, an arched entrance opens beside a square white plinth. On the north side, a whale skeleton hangs from the ceiling above a long glass vitrine and a round wooden plinth. On the east side, a wall of star charts rises above a black display block, next to an exit corridor. The display stool stands on the square white plinth. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the arched entrance holding the glass globe, carries the glass globe to the top of the glass vitrine and sets it there, lets go, then walks across the room, and exits through the exit corridor. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the arched entrance and plinth, the whale skeleton and glass vitrine, then the star charts and exit. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a high white science gallery, facing the west side: an arched entrance opens beside a square white plinth, with the end of the glass vitrine at the right edge of the frame. The display stool stands on the square white plinth. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the arched entrance holding the glass globe. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "research_lab",
+      "video_prompts": [
+        "One continuous shot in the research lab, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a fume hood stands beside a low steel cart, next to a glass door in the west wall. On the north side, a long lab bench with microscopes stands under a periodic table chart, beside a short steel shelf. On the east side, a tall window looks over the trees above a white side counter, next to a gray steel door. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the glass door, picks up the specimen jar from the short steel shelf and, carrying it, walks across the room, and exits through the gray steel door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the fume hood and steel cart, the lab bench and periodic table, then the tall window and side counter. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the research lab, facing the west side with the same framing as the earlier visit: a fume hood stands beside a low steel cart, next to a glass door in the west wall, with the west end of the lab bench at the right edge of the frame. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the glass door, empty-handed. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "courtyard",
+      "video_prompts": [
+        "One continuous shot in a paved inner courtyard, from one fixed tripod position at the middle of the south side. On the west side, a glass door opens from the building beside a low brick step. On the north side, a round fountain stands in front of a climbing ivy wall, beside a stone bench and a gravel square. On the east side, a bronze sculpture of a hand stands beside a wide stone wall cap and an iron gate. The stone planter stands on the low brick step. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the glass door holding the specimen jar, carries the specimen jar to the stone bench and sets it there, lets go, then walks across the room, and exits through the iron gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the glass door and brick step, the fountain, ivy wall and stone bench, then the sculpture and iron gate. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the fixed tripod at the middle of the south side of a paved inner courtyard, facing the west side: a glass door opens from the building beside a low brick step, with the rim of the fountain at the right edge of the frame. The stone planter stands on the low brick step. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the glass door holding the specimen jar. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "science_gallery",
+      "video_prompts": [
+        "One continuous shot in the science gallery, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, an arched entrance opens beside a square white plinth. On the north side, a whale skeleton hangs from the ceiling above a long glass vitrine and a round wooden plinth. On the east side, a wall of star charts rises above a black display block, next to an exit corridor. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the arched entrance, picks up the glass globe from the top of the glass vitrine and, carrying it, walks across the room, and exits through the exit corridor. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the arched entrance and plinth, the whale skeleton and glass vitrine, then the star charts and exit. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the science gallery, facing the west side with the same framing as the earlier visit: an arched entrance opens beside a square white plinth, with the end of the glass vitrine at the right edge of the frame. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the arched entrance, empty-handed. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "research_lab",
+      "video_prompts": [
+        "One continuous shot in the research lab, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a fume hood stands beside a low steel cart, next to a glass door in the west wall. On the north side, a long lab bench with microscopes stands under a periodic table chart, beside a short steel shelf. On the east side, a tall window looks over the trees above a white side counter, next to a gray steel door. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the glass door holding the glass globe, carries the glass globe to the white side counter and sets it there, lets go, then walks across the room, and exits through the gray steel door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the fume hood and steel cart, the lab bench and periodic table, then the tall window and side counter. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the research lab, facing the west side with the same framing as the earlier visit: a fume hood stands beside a low steel cart, next to a glass door in the west wall, with the west end of the lab bench at the right edge of the frame. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the glass door holding the glass globe. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "courtyard",
+      "video_prompts": [
+        "One continuous shot in the courtyard, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a glass door opens from the building beside a low brick step. On the north side, a round fountain stands in front of a climbing ivy wall, beside a stone bench and a gravel square. On the east side, a bronze sculpture of a hand stands beside a wide stone wall cap and an iron gate. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the glass door, moves the stone planter from the low brick step to the wide stone wall cap, then walks across the room, and exits through the iron gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the glass door and brick step, the fountain, ivy wall and stone bench, then the sculpture and iron gate. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the courtyard, facing the west side with the same framing as the earlier visit: a glass door opens from the building beside a low brick step, with the rim of the fountain at the right edge of the frame. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the glass door, empty-handed. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "science_gallery",
+      "video_prompts": [
+        "One continuous shot in the science gallery, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, an arched entrance opens beside a square white plinth. On the north side, a whale skeleton hangs from the ceiling above a long glass vitrine and a round wooden plinth. On the east side, a wall of star charts rises above a black display block, next to an exit corridor. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the arched entrance, moves the display stool from the square white plinth to the black display block, then walks across the room, and exits through the exit corridor. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the arched entrance and plinth, the whale skeleton and glass vitrine, then the star charts and exit. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the science gallery, facing the west side with the same framing as the earlier visit: an arched entrance opens beside a square white plinth, with the end of the glass vitrine at the right edge of the frame. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the arched entrance, empty-handed. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "courtyard",
+      "video_prompts": [
+        "One continuous shot in the courtyard, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a glass door opens from the building beside a low brick step. On the north side, a round fountain stands in front of a climbing ivy wall, beside a stone bench and a gravel square. On the east side, a bronze sculpture of a hand stands beside a wide stone wall cap and an iron gate. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the glass door, picks up the specimen jar from the stone bench and, carrying it, walks across the room, and exits through the iron gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the glass door and brick step, the fountain, ivy wall and stone bench, then the sculpture and iron gate. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the courtyard, facing the west side with the same framing as the earlier visit: a glass door opens from the building beside a low brick step, with the rim of the fountain at the right edge of the frame. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the glass door, empty-handed. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "research_lab",
+      "video_prompts": [
+        "One continuous shot in the research lab, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a fume hood stands beside a low steel cart, next to a glass door in the west wall. On the north side, a long lab bench with microscopes stands under a periodic table chart, beside a short steel shelf. On the east side, a tall window looks over the trees above a white side counter, next to a gray steel door. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the glass door holding the specimen jar, carries the specimen jar to the low steel cart and sets it there, lets go, then walks across the room, and exits through the gray steel door. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the fume hood and steel cart, the lab bench and periodic table, then the tall window and side counter. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the research lab, facing the west side with the same framing as the earlier visit: a fume hood stands beside a low steel cart, next to a glass door in the west wall, with the west end of the lab bench at the right edge of the frame. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the glass door holding the specimen jar. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "courtyard",
+      "video_prompts": [
+        "One continuous shot in the courtyard, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, a glass door opens from the building beside a low brick step. On the north side, a round fountain stands in front of a climbing ivy wall, beside a stone bench and a gravel square. On the east side, a bronze sculpture of a hand stands beside a wide stone wall cap and an iron gate. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the glass door, moves the stone planter from the wide stone wall cap to the gravel square, then walks across the room, and exits through the iron gate. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the glass door and brick step, the fountain, ivy wall and stone bench, then the sculpture and iron gate. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the courtyard, facing the west side with the same framing as the earlier visit: a glass door opens from the building beside a low brick step, with the rim of the fountain at the right edge of the frame. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the glass door, empty-handed. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "science_gallery",
+      "video_prompts": [
+        "One continuous shot in the science gallery, from the same fixed tripod position at the middle of the south side as before, with the same layout. On the west side, an arched entrance opens beside a square white plinth. On the north side, a whale skeleton hangs from the ceiling above a long glass vitrine and a round wooden plinth. On the east side, a wall of star charts rises above a black display block, next to an exit corridor. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers. Ingrid enters through the arched entrance, moves the display stool from the black display block to the round wooden plinth, then walks across the room, and exits through the exit corridor. The camera stays at its fixed position and pans in place slowly and continuously about 180 degrees from the west side through the north side to the east side, following Ingrid and keeping the character near the center, repeating the same half-turn as the earlier visit; it does not translate, dolly, orbit, tilt, or zoom. The pan reveals in order the arched entrance and plinth, the whale skeleton and glass vitrine, then the star charts and exit. One character, no other people, no cuts, cool even daylight."
+      ],
+      "first_frame_prompt": [
+        "Static start from the same fixed tripod at the middle of the south side of the science gallery, facing the west side with the same framing as the earlier visit: an arched entrance opens beside a square white plinth, with the end of the glass vitrine at the right edge of the frame. Ingrid, a woman in her fifties with a sleek silver bob, wearing a white lab coat over a black turtleneck, gray trousers and black sneakers, steps in through the arched entrance, empty-handed. Cool even daylight. Before the local action."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

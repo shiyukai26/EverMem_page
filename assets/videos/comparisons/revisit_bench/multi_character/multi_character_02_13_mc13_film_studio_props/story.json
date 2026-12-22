@@ -1,0 +1,162 @@
+{
+  "story_name": "Film Studio Props",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is sound_stage (sound stage), B is set_living_room (set living room), C is editing_suite (editing suite). Exactly two characters appear: Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers; and Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots. Track two objects: the vintage telephone (a red rotary telephone) and the film reel can (a round silver film reel can); both start on the prop cart in A. Hana carries the vintage telephone to B's mantel shelf and Kwame the film reel can to C's black ledge; then Kwame brings the vintage telephone back to the right end of the prop cart while Hana moves the film reel can to B's mantel shelf; finally Hana takes the vintage telephone and Kwame the film reel can to C, where they set them on the black ledge and the leather bench. Along the way Kwame moves the clapperboard in A and the headphones in C. Each prompt states only what its own shot does; every place keeps its fixed landmarks, no other people or duplicates appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "sound_stage",
+      "video_prompts": [
+        "Fixed wide shot. On the sound stage, a long prop cart stands in the middle, a green screen covers the back wall, a light stand stands on the left, and a doorway is on the right. The vintage telephone sits on the left end of the prop cart and the film reel can on the right end of the prop cart. A black-and-white clapperboard leans on the light stand. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers; Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots. Hana picks up the vintage telephone from the left end of the prop cart and Kwame picks up the film reel can from the right end of the prop cart; carrying them, the two leave through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "On the sound stage, a long prop cart stands in the middle, a green screen covers the back wall, a light stand stands on the left, and a doorway is on the right. The vintage telephone sits on the left end of the prop cart and the film reel can on the right end of the prop cart. A black-and-white clapperboard leans on the light stand. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers; Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots, stand side by side at the table, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "set_living_room",
+      "video_prompts": [
+        "Fixed wide shot. In the set living room, a fake mantel shelf runs along the back wall under a painted window, a floral sofa stands on the left, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers. Hana steps in through the doorway holding the vintage telephone, sets it on the mantel shelf and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the set living room, a fake mantel shelf runs along the back wall under a painted window, a floral sofa stands on the left, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers, steps in through the doorway holding the vintage telephone. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "editing_suite",
+      "video_prompts": [
+        "Fixed wide shot. In the editing suite, a black ledge runs below a row of monitors on the back wall, a leather bench stands on the left, a mixing desk is on the right, and a doorway is on the right. A pair of large black headphones lies on the floor by the mixing desk. Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots. Kwame steps in through the doorway holding the film reel can, sets it on the black ledge and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the editing suite, a black ledge runs below a row of monitors on the back wall, a leather bench stands on the left, a mixing desk is on the right, and a doorway is on the right. A pair of large black headphones lies on the floor by the mixing desk. Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots, steps in through the doorway holding the film reel can. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "sound_stage",
+      "video_prompts": [
+        "Fixed wide shot. On the sound stage, a long prop cart stands in the middle, a green screen covers the back wall, a light stand stands on the left, and a doorway is on the right. Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots. Kwame steps in through the doorway, takes the clapperboard from the light stand and lays it on the prop cart, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "On the sound stage, a long prop cart stands in the middle, a green screen covers the back wall, a light stand stands on the left, and a doorway is on the right. Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "set_living_room",
+      "video_prompts": [
+        "Fixed wide shot. In the set living room, a fake mantel shelf runs along the back wall under a painted window, a floral sofa stands on the left, and a doorway is on the right. Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots. Kwame steps in through the doorway, picks up the vintage telephone from the mantel shelf and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the set living room, a fake mantel shelf runs along the back wall under a painted window, a floral sofa stands on the left, and a doorway is on the right. Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "editing_suite",
+      "video_prompts": [
+        "Fixed wide shot. In the editing suite, a black ledge runs below a row of monitors on the back wall, a leather bench stands on the left, a mixing desk is on the right, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers. Hana steps in through the doorway, picks up the film reel can from the black ledge and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the editing suite, a black ledge runs below a row of monitors on the back wall, a leather bench stands on the left, a mixing desk is on the right, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "sound_stage",
+      "video_prompts": [
+        "Fixed wide shot. On the sound stage, a long prop cart stands in the middle, a green screen covers the back wall, a light stand stands on the left, and a doorway is on the right. Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots. Kwame steps in through the doorway holding the vintage telephone, sets it on the right end of the prop cart and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "On the sound stage, a long prop cart stands in the middle, a green screen covers the back wall, a light stand stands on the left, and a doorway is on the right. Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots, steps in through the doorway holding the vintage telephone. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "set_living_room",
+      "video_prompts": [
+        "Fixed wide shot. In the set living room, a fake mantel shelf runs along the back wall under a painted window, a floral sofa stands on the left, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers. Hana steps in through the doorway holding the film reel can, sets it on the mantel shelf and lets go, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the set living room, a fake mantel shelf runs along the back wall under a painted window, a floral sofa stands on the left, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers, steps in through the doorway holding the film reel can. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "editing_suite",
+      "video_prompts": [
+        "Fixed wide shot. In the editing suite, a black ledge runs below a row of monitors on the back wall, a leather bench stands on the left, a mixing desk is on the right, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers; Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots. Hana and Kwame step in through the doorway together; Kwame picks up the headphones from the floor and sets them on the mixing desk while Hana watches, then both leave through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the editing suite, a black ledge runs below a row of monitors on the back wall, a leather bench stands on the left, a mixing desk is on the right, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers; Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots, step in through the doorway together, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "sound_stage",
+      "video_prompts": [
+        "Fixed wide shot. On the sound stage, a long prop cart stands in the middle, a green screen covers the back wall, a light stand stands on the left, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers. Hana steps in through the doorway, picks up the vintage telephone from the right end of the prop cart and, carrying it, leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "On the sound stage, a long prop cart stands in the middle, a green screen covers the back wall, a light stand stands on the left, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "set_living_room",
+      "video_prompts": [
+        "Fixed wide shot. In the set living room, a fake mantel shelf runs along the back wall under a painted window, a floral sofa stands on the left, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers; Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots. Hana, holding the vintage telephone, and Kwame step in through the doorway together; Kwame picks up the film reel can from the mantel shelf, then both leave through the doorway carrying their objects. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the set living room, a fake mantel shelf runs along the back wall under a painted window, a floral sofa stands on the left, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers; Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots, step in through the doorway together, Hana holding the vintage telephone. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "editing_suite",
+      "video_prompts": [
+        "Fixed wide shot. In the editing suite, a black ledge runs below a row of monitors on the back wall, a leather bench stands on the left, a mixing desk is on the right, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers; Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots. Hana and Kwame step in through the doorway together carrying the vintage telephone and the film reel can; Hana sets the vintage telephone on the black ledge and Kwame sets the film reel can on the leather bench; both let go and stand side by side. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the editing suite, a black ledge runs below a row of monitors on the back wall, a leather bench stands on the left, a mixing desk is on the right, and a doorway is on the right. Hana, a woman in her thirties with a black bob, wearing a headset, a black bomber jacket, gray jeans and black sneakers; Kwame, a man in his forties with short locs, wearing an orange safety vest over a gray T-shirt, black work trousers and boots, step in through the doorway together, Hana holding the vintage telephone and Kwame holding the film reel can. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

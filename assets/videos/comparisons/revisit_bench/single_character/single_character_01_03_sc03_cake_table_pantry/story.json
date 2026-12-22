@@ -1,0 +1,162 @@
+{
+  "story_name": "Cake Table Pantry",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is bakery_kitchen (bakery kitchen), B is dining_room (dining room), C is pantry (pantry). Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, is the only person and keeps the same look throughout. In A, the cake is worked on at every visit: frosting first, then strawberries, then it is moved to the wooden sideboard at the back, then candles. In B, the dining table collects one more kind of item at every visit: plates, glasses, vase of tulips, folded napkins. In C, one loose object is put away at every visit. Each prompt states only what its own shot does; everything added or moved before must stay exactly as it was. Fixed furniture never changes, no other people appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "bakery_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the bakery kitchen, a steel worktable stands on the left, a wooden sideboard stands at the back under a row of copper pots, a tall white fridge is on the right side of the back wall, and a doorway is on the right. A plain unfrosted round cake sits on a white cake stand on the steel worktable. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, spreads frosting over the plain cake on the cake stand, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bakery kitchen, a steel worktable stands on the left, a wooden sideboard stands at the back under a row of copper pots, a tall white fridge is on the right side of the back wall, and a doorway is on the right. A plain unfrosted round cake sits on a white cake stand on the steel worktable. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "dining_room",
+      "video_prompts": [
+        "Fixed wide shot. In the dining room, a long wooden dining table stands in the middle, a glass-front cabinet stands at the back, a window with yellow curtains is on the left wall, and a doorway is on the right. Nothing is set on the long dining table. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, sets out plates along the dining table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the dining room, a long wooden dining table stands in the middle, a glass-front cabinet stands at the back, a window with yellow curtains is on the left wall, and a doorway is on the right. Nothing is set on the long dining table. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "pantry",
+      "video_prompts": [
+        "Fixed wide shot. In the pantry, tall wooden shelves line the left wall, a small step stool stands at the back below a high shelf, a chest freezer is on the right side of the back wall, and a doorway is on the right. A sack of flour lies on the floor by the doorway, a basket of eggs sits on the chest freezer, a glass jar of honey stands on the step stool, and a stack of baking trays leans against the freezer. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, lifts the sack of flour from the floor and sets it on the lowest wooden shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the pantry, tall wooden shelves line the left wall, a small step stool stands at the back below a high shelf, a chest freezer is on the right side of the back wall, and a doorway is on the right. A sack of flour lies on the floor by the doorway, a basket of eggs sits on the chest freezer, a glass jar of honey stands on the step stool, and a stack of baking trays leans against the freezer. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "bakery_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the bakery kitchen, a steel worktable stands on the left, a wooden sideboard stands at the back under a row of copper pots, a tall white fridge is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, arranges strawberries on the top of the cake on the worktable, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bakery kitchen, a steel worktable stands on the left, a wooden sideboard stands at the back under a row of copper pots, a tall white fridge is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "dining_room",
+      "video_prompts": [
+        "Fixed wide shot. In the dining room, a long wooden dining table stands in the middle, a glass-front cabinet stands at the back, a window with yellow curtains is on the left wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, places a glass beside each plate on the dining table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the dining room, a long wooden dining table stands in the middle, a glass-front cabinet stands at the back, a window with yellow curtains is on the left wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "pantry",
+      "video_prompts": [
+        "Fixed wide shot. In the pantry, tall wooden shelves line the left wall, a small step stool stands at the back below a high shelf, a chest freezer is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, moves the basket of eggs from the chest freezer to the middle wooden shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the pantry, tall wooden shelves line the left wall, a small step stool stands at the back below a high shelf, a chest freezer is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "bakery_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the bakery kitchen, a steel worktable stands on the left, a wooden sideboard stands at the back under a row of copper pots, a tall white fridge is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, carries the cake on its stand from the worktable to the wooden sideboard, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bakery kitchen, a steel worktable stands on the left, a wooden sideboard stands at the back under a row of copper pots, a tall white fridge is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "dining_room",
+      "video_prompts": [
+        "Fixed wide shot. In the dining room, a long wooden dining table stands in the middle, a glass-front cabinet stands at the back, a window with yellow curtains is on the left wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, places a vase of tulips in the middle of the dining table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the dining room, a long wooden dining table stands in the middle, a glass-front cabinet stands at the back, a window with yellow curtains is on the left wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "pantry",
+      "video_prompts": [
+        "Fixed wide shot. In the pantry, tall wooden shelves line the left wall, a small step stool stands at the back below a high shelf, a chest freezer is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, picks up the jar of honey from the step stool and puts it on the high shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the pantry, tall wooden shelves line the left wall, a small step stool stands at the back below a high shelf, a chest freezer is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "bakery_kitchen",
+      "video_prompts": [
+        "Fixed wide shot. In the bakery kitchen, a steel worktable stands on the left, a wooden sideboard stands at the back under a row of copper pots, a tall white fridge is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, pushes candles into the top of the cake on the sideboard, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bakery kitchen, a steel worktable stands on the left, a wooden sideboard stands at the back under a row of copper pots, a tall white fridge is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "dining_room",
+      "video_prompts": [
+        "Fixed wide shot. In the dining room, a long wooden dining table stands in the middle, a glass-front cabinet stands at the back, a window with yellow curtains is on the left wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, lays a folded napkin on each plate on the dining table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the dining room, a long wooden dining table stands in the middle, a glass-front cabinet stands at the back, a window with yellow curtains is on the left wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "pantry",
+      "video_prompts": [
+        "Fixed wide shot. In the pantry, tall wooden shelves line the left wall, a small step stool stands at the back below a high shelf, a chest freezer is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs. Rosa steps in through the doorway, slides the stack of baking trays from beside the freezer onto the top wooden shelf, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the pantry, tall wooden shelves line the left wall, a small step stool stands at the back below a high shelf, a chest freezer is on the right side of the back wall, and a doorway is on the right. Rosa, a woman in her fifties with short gray curly hair, wearing a red headscarf, a white chef's jacket, black trousers and black clogs, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}

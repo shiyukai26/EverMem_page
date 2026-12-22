@@ -1,0 +1,162 @@
+{
+  "story_name": "Candle Bath Towels",
+  "story_overview": "Twelve single-shot scenes on route A,B,C,A,B,C,A,B,C,A,B,C: A is living_room (living room), B is bathroom (bathroom), C is den (den). Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, is the only person and keeps the same look throughout. In A, Hugo sets something going that runs on its own (a tall white pillar candle on a brass dish) and stops it at the last visit; in B, Hugo starts a second one (the water in the clawfoot bathtub) and stops it at the third visit; in C, Hugo does a task step by step while the program playing on the television keeps moving by itself. Whatever runs on its own keeps running while nobody watches, and what was stopped or done stays as it was left. Each prompt states only what its own shot does; every place keeps its fixed landmarks, no other people appear, and every first frame precedes the local action.",
+  "scenes": [
+    {
+      "scene_num": 1,
+      "id": "living_room",
+      "video_prompts": [
+        "Fixed wide shot. In the living room, a low wooden coffee table stands in the middle, a gray sofa is on the left, a bookshelf stands at the back, and a doorway is on the right. A tall white pillar candle, unlit, stands on a brass dish on the coffee table, beside a small potted succulent. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, lights the tall white candle on the coffee table with a long match, and its flame flickers, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the living room, a low wooden coffee table stands in the middle, a gray sofa is on the left, a bookshelf stands at the back, and a doorway is on the right. A tall white pillar candle, unlit, stands on a brass dish on the coffee table, beside a small potted succulent. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 2,
+      "id": "bathroom",
+      "video_prompts": [
+        "Fixed wide shot. In the bathroom, a white clawfoot bathtub with a chrome tap stands on the left, a sink with a round mirror is at the back, a towel rail is on the right wall, and a doorway is on the right. The bathtub is dry and the tap is closed; a glass jar of bath salts stands on the tub's edge. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, turns on the chrome tap of the bathtub so water pours in, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bathroom, a white clawfoot bathtub with a chrome tap stands on the left, a sink with a round mirror is at the back, a towel rail is on the right wall, and a doorway is on the right. The bathtub is dry and the tap is closed; a glass jar of bath salts stands on the tub's edge. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 3,
+      "id": "den",
+      "video_prompts": [
+        "Fixed wide shot. In the den, a wide folding table stands on the left, a television sits on a low cabinet at the back, an armchair stands on the right, and a doorway is on the right. Four unfolded towels, blue, white, green and yellow, lie in a heap on the armchair. The television is playing a nature program. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, folds the blue towel and sets it on the folding table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the den, a wide folding table stands on the left, a television sits on a low cabinet at the back, an armchair stands on the right, and a doorway is on the right. Four unfolded towels, blue, white, green and yellow, lie in a heap on the armchair. The television is playing a nature program. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 4,
+      "id": "living_room",
+      "video_prompts": [
+        "Fixed wide shot. In the living room, a low wooden coffee table stands in the middle, a gray sofa is on the left, a bookshelf stands at the back, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, spreads a red throw blanket over the back of the sofa, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the living room, a low wooden coffee table stands in the middle, a gray sofa is on the left, a bookshelf stands at the back, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 5,
+      "id": "bathroom",
+      "video_prompts": [
+        "Fixed wide shot. In the bathroom, a white clawfoot bathtub with a chrome tap stands on the left, a sink with a round mirror is at the back, a towel rail is on the right wall, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, lays a white bath mat on the floor beside the tub, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bathroom, a white clawfoot bathtub with a chrome tap stands on the left, a sink with a round mirror is at the back, a towel rail is on the right wall, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 6,
+      "id": "den",
+      "video_prompts": [
+        "Fixed wide shot. In the den, a wide folding table stands on the left, a television sits on a low cabinet at the back, an armchair stands on the right, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, folds the white towel and lays it on the folding table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the den, a wide folding table stands on the left, a television sits on a low cabinet at the back, an armchair stands on the right, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 7,
+      "id": "living_room",
+      "video_prompts": [
+        "Fixed wide shot. In the living room, a low wooden coffee table stands in the middle, a gray sofa is on the left, a bookshelf stands at the back, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, takes a green hardback book from the bookshelf and lays it on the sofa cushion, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the living room, a low wooden coffee table stands in the middle, a gray sofa is on the left, a bookshelf stands at the back, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 8,
+      "id": "bathroom",
+      "video_prompts": [
+        "Fixed wide shot. In the bathroom, a white clawfoot bathtub with a chrome tap stands on the left, a sink with a round mirror is at the back, a towel rail is on the right wall, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, turns off the chrome tap of the bathtub, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bathroom, a white clawfoot bathtub with a chrome tap stands on the left, a sink with a round mirror is at the back, a towel rail is on the right wall, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 9,
+      "id": "den",
+      "video_prompts": [
+        "Fixed wide shot. In the den, a wide folding table stands on the left, a television sits on a low cabinet at the back, an armchair stands on the right, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, folds the green towel and sets it on the folding table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the den, a wide folding table stands on the left, a television sits on a low cabinet at the back, an armchair stands on the right, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 10,
+      "id": "living_room",
+      "video_prompts": [
+        "Fixed wide shot. In the living room, a low wooden coffee table stands in the middle, a gray sofa is on the left, a bookshelf stands at the back, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, blows out the candle on the coffee table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the living room, a low wooden coffee table stands in the middle, a gray sofa is on the left, a bookshelf stands at the back, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 11,
+      "id": "bathroom",
+      "video_prompts": [
+        "Fixed wide shot. In the bathroom, a white clawfoot bathtub with a chrome tap stands on the left, a sink with a round mirror is at the back, a towel rail is on the right wall, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, sets a yellow rubber duck on the edge of the tub, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the bathroom, a white clawfoot bathtub with a chrome tap stands on the left, a sink with a round mirror is at the back, a towel rail is on the right wall, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    },
+    {
+      "scene_num": 12,
+      "id": "den",
+      "video_prompts": [
+        "Fixed wide shot. In the den, a wide folding table stands on the left, a television sits on a low cabinet at the back, an armchair stands on the right, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers. Hugo steps in through the doorway, folds the yellow towel and lays it on the folding table, then leaves through the doorway. Background and lighting remain static."
+      ],
+      "first_frame_prompt": [
+        "In the den, a wide folding table stands on the left, a television sits on a low cabinet at the back, an armchair stands on the right, and a doorway is on the right. Hugo, a man in his thirties with short brown hair and a trimmed beard, wearing a navy henley, gray sweatpants and slippers, stands just inside the doorway, empty-handed. Before the local action; static lighting."
+      ],
+      "cut": [
+        true
+      ]
+    }
+  ]
+}
